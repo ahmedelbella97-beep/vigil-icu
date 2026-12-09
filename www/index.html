@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Vigil ICU v12.2 — Bedside Critical Care OS</title>
+<title>Vigil ICU v13.0 — Bedside Critical Care OS</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Vigil ICU">
@@ -336,7 +336,7 @@
   .code-step.done .cs-txt { text-decoration: line-through; opacity: .75; }
 
 
-  /* v12.2 DYNAMIC MONITORS, ECHO/POCUS & HAND SKILLS */
+  /* v13.0 DYNAMIC MONITORS, ECHO/POCUS & HAND SKILLS */
   .mon-bar { display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
   .pocus-stage { display: grid; grid-template-columns: 1fr 1.35fr; gap: 10px; margin-bottom: 10px; align-items: stretch; }
   @media (max-width: 640px) { .pocus-stage { grid-template-columns: 1fr; } }
@@ -351,7 +351,7 @@
   .vent-ro-box strong { font-size: 14px; font-family: monospace; }
 
 
-/* === v12.2 REAL CLINICAL PHOTO & VIDEO STAGE === */
+/* === v13.0 REAL CLINICAL PHOTO & VIDEO STAGE === */
 .real-media-stage { display:flex; flex-direction:column; gap:10px; margin-bottom:10px; }
 .real-video-box { position:relative; width:100%; aspect-ratio:16/9; background:#030711; border:1px solid var(--border); border-radius:12px; overflow:hidden; }
 .real-video-box iframe, .real-video-box video { width:100%; height:100%; border:0; display:block; background:#000; }
@@ -379,7 +379,7 @@
 .media-lb img { max-width:96vw; max-height:78vh; border-radius:12px; border:1px solid rgba(148,163,184,0.35); box-shadow:0 20px 50px rgba(0,0,0,0.8); }
 .media-lb-cap { color:#e2e8f0; font-size:13px; font-weight:700; margin-top:10px; text-align:center; max-width:680px; }
 
-/* === v12.2 BEDSIDE FLOW & ZERO-FRICTION UX === */
+/* === v13.0 BEDSIDE FLOW & ZERO-FRICTION UX === */
 .sp-jump { background:rgba(14,165,233,0.16); border:1px solid rgba(56,189,248,0.45); color:#38bdf8; }
 .sp-crash { background:rgba(245,158,11,0.18); border:1px solid rgba(245,158,11,0.5); color:#fbbf24; }
 .bed-pill-bar { display:flex; gap:6px; overflow-x:auto; padding:2px 0 8px; margin-bottom:6px; scrollbar-width:none; }
@@ -419,7 +419,7 @@
 .pro-status-msg { font-size:12px; font-weight:700; min-height:18px; }
 
 
-/* === v12.2 12-SPECIALTY MASTER ICU DIAGNOSIS DATABASE === */
+/* === v13.0 12-SPECIALTY MASTER ICU DIAGNOSIS DATABASE === */
 .dx-onco { background:rgba(168,85,247,0.18); color:#d8b4fe; border:1px solid rgba(168,85,247,0.4); }
 .dx-heme { background:rgba(225,29,72,0.18); color:#fda4af; border:1px solid rgba(225,29,72,0.4); }
 .dx-rheum { background:rgba(245,158,11,0.18); color:#fcd34d; border:1px solid rgba(245,158,11,0.4); }
@@ -444,7 +444,7 @@
       <img src="data:image/jpeg;base64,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" alt="Vigil ICU Logo" style="width:100%;height:100%;object-fit:cover;display:block;">
     </div>
     <h1>Vigil ICU</h1>
-    <span class="ver-pill">v12.2</span>
+    <span class="ver-pill">v13.0</span>
   </div>
   <div class="status-pills">
     <button class="sp-btn sp-jump" onclick="openSpotlight()" title="Quick Jump (Cmd/Ctrl+K)">🔍 Jump</button>
@@ -581,7 +581,8 @@
         </div>
         <button class="btn btn-xs" onclick="openAdmit(true)">✎ Edit</button>
       </div>
-      <div id="bh-dx" style="display:flex;gap:5px;flex-wrap:wrap;"></div>
+      <div id="bh-dx" style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;"></div>
+      <div id="bh-conflicts" style="display:flex;flex-direction:column;gap:5px;"></div>
       <div id="bh-vitals" class="v-strip"></div>
       <div id="bh-tbar" class="timer-bar">
         <div style="display:flex;align-items:center;gap:7px;">
@@ -1519,15 +1520,21 @@ const DX_DB = [
 ];
 
 const CONFLICTS = [
-  { p:["septic_shock","adhf"], t:"Septic Fluids vs Pulmonary Edema", d:"Use PLR/VTI dynamic checks, small 250mL boluses, lung B-lines, earlier NE." },
-  { p:["septic_shock","ards"], t:"Septic Fluids vs ARDS Conservative Fluids", d:"Prioritize NE for MAP ≥65; avoid positive fluid balance." },
-  { p:["tbi_icp","ards"], t:"TBI Normocapnia vs ARDS Permissive Hypercapnia", d:"Keep 6 mL/kg PBW & raise RR to hold PaCO₂ 35–38 (no hypercapnia!)." },
+  { p:["septic_shock","adhf"], t:"Septic Fluids vs Pulmonary Edema", d:"Use PLR/VTI dynamic checks, tiny 250mL boluses, Lung B-lines & earlier Norepinephrine." },
+  { p:["septic_shock","ards"], t:"Septic Fluids vs ARDS Conservative Fluids", d:"Prioritize Norepinephrine for MAP ≥65; avoid positive fluid balance." },
+  { p:["tbi_icp","ards"], t:"TBI Normocapnia vs ARDS Permissive Hypercapnia", d:"Keep 6 mL/kg PBW & raise RR to hold PaCO₂ 35–38 (avoid hypercapnia!)." },
   { p:["aki","septic_shock"], t:"Nephrotoxin Stewardship in Septic AKI", d:"Renal-adjust Meropenem/Vanco; avoid Pip-Tazo + Vanco combo." },
-  { p:["hemorrhagic_shock","tbi_icp"], t:"Permissive Hypotension vs TBI Perfusion", d:"TBI overrides permissive hypotension — maintain SBP ≥110 mmHg with 1:1:1 blood products!" },
+  { p:["hemorrhagic_shock","tbi_icp"], t:"Permissive Hypotension vs TBI Perfusion", d:"TBI overrides permissive hypotension — keep SBP ≥110 mmHg with 1:1:1 blood products!" },
   { p:["massive_pe","septic_shock"], t:"RV Overload vs Sepsis Fluid Boluses", d:"Massive PE crashes with large fluid boluses — use early Norepinephrine & Echo guidance!" },
   { p:["tls","aki"], t:"TLS Aggressive Hydration vs Oliguric AKI", d:"Monitor Lung B-lines & UOP hourly; switch to early CRRT instead of forcing fluids into anuric lungs." },
   { p:["dka","adhf"], t:"DKA Rehydration vs Heart Failure", d:"Give slower balanced crystalloids (150–250 mL/h) with serial Lung B-lines & IVC checks." },
-  { p:["ugib","stemi"], t:"GI Hemorrhage vs Dual Antiplatelet Therapy", d:"Hold anticoagulants & P2Y12 until emergent EGD hemostasis; coordinate GI + Cardiology immediately." }
+  { p:["ugib","stemi"], t:"GI Hemorrhage vs Dual Antiplatelet Therapy", d:"Hold anticoagulants & P2Y12 until emergent EGD hemostasis; coordinate GI + Cardiology STAT." },
+  { p:["ugib","af_rvr"], t:"Active GI Bleed vs AF Anticoagulation", d:"HOLD Enoxaparin/Heparin/DOACs immediately until EGD hemostasis achieved!" },
+  { p:["ugib","massive_pe"], t:"Active GI Bleed vs PE Anticoagulation/Lysis", d:"Systemic thrombolysis & Heparin contraindicated — evaluate IVC filter / mechanical thrombectomy!" },
+  { p:["ich_sah","af_rvr"], t:"Intracranial Bleed vs Anticoagulation", d:"REVERSE & HOLD all anticoagulants immediately; target SBP 130–140 mmHg!" },
+  { p:["ich_sah","stemi"], t:"Intracranial Bleed vs ACS Antithrombotics", d:"Absolute contraindication to thrombolysis/anticoagulants — urgent Neuro + Cardio joint plan!" },
+  { p:["tamponade","ards"], t:"Cardiac Tamponade vs High PEEP Ventilation", d:"High PEEP collapses RV preload in Tamponade — drain pericardium BEFORE escalating PEEP!" },
+  { p:["hit","massive_pe"], t:"HIT vs Heparin Therapy for PE", d:"NEVER use UFH or Enoxaparin in HIT — use Argatroban or Bivalirudin instead!" }
 ];
 
 const DRUG_DB = [
@@ -1981,7 +1988,17 @@ function renderBedHome() {
   $("bh-meta").textContent=`${pt.age}${pt.sex} · ${pt.wt}kg · ${pt.ht}cm · PBW ${pbw(pt)}kg · CrCl ${crcl(pt)}`;
   const alg=(pt.hx.alg||"").trim(), ha=alg&&alg.toLowerCase()!=="nkda";
   $("bh-alg").classList.toggle("hidden",!ha); if(ha)$("bh-alg").textContent=`⚠ ${alg}`;
-  $("bh-dx").innerHTML=pt.dx.map(id=>{const d=DX_DB.find(x=>x.id===id);return d?`<span class="dx-tag ${d.cls}">${d.name}</span>`:"";}).join("");
+  $("bh-dx").innerHTML = pt.dx.map((id, idx) => {
+    const d = DX_DB.find(x => x.id === id);
+    if (!d) return "";
+    const tag = idx === 0 ? "1° " : "2° ";
+    return `<span class="dx-tag ${d.cls}" style="cursor:pointer;" onclick="openSheet('sh-dx')">${tag}${d.name}</span>`;
+  }).join("") + `<button class="btn btn-em btn-xs" style="border-radius:999px;padding:3px 9px;" onclick="openSheet('sh-dx');setTimeout(()=>{if($('dx-search'))$('dx-search').focus();},80);">+ Secondary Dx</button>`;
+  const bhc = $("bh-conflicts");
+  if (bhc) {
+    const cs = CONFLICTS.filter(c => pt.dx.includes(c.p[0]) && pt.dx.includes(c.p[1]));
+    bhc.innerHTML = cs.map(c => `<div class="alert-box al-amber" style="padding:6px 9px;font-size:11px;margin:0;"><strong>⚡ Conflict — ${c.t}:</strong> ${c.d}</div>`).join("");
+  }
   $("bh-vitals").innerHTML=`
     <div class="v-box"><small>HR</small><strong style="color:${pt.v.hr>110?'var(--amber)':'var(--emerald)'}">${pt.v.hr}</strong></div>
     <div class="v-box"><small>MAP</small><strong style="color:${pt.v.map<65?'var(--rose)':'var(--emerald)'}">${pt.v.map}</strong></div>
@@ -2147,7 +2164,7 @@ function renderDx() {
       <div class="card" id="dx-card-${d.id}" style="border-color:rgba(16,185,129,0.28);">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
           <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-            <span class="dx-tag ${d.cls}">${d.name}</span>
+            <span class="pill ${pt.dx.indexOf(d.id)===0?'pill-em':'pill-amber'}">${pt.dx.indexOf(d.id)===0?'1° PRIMARY':'2° SECONDARY'}</span><span class="dx-tag ${d.cls}">${d.name}</span>${(pt.dxMeta&&pt.dxMeta[d.id])?`<span style="font-size:10px;color:#38bdf8;font-weight:700;">(${pt.dxMeta[d.id].src} · ${pt.dxMeta[d.id].ts})</span>`:""}
             ${spObj ? `<span style="font-size:10px;color:var(--muted);font-weight:700;">${spObj.lbl} · ${d.gl||''}</span>` : ''}
           </div>
           ${drugObjs.length ? `<button class="btn btn-em btn-xs" onclick="pushDx('${d.id}')">💊 + Push All ${drugObjs.length} Drugs to Sheet</button>` : ''}
@@ -2200,36 +2217,98 @@ function pushSingleDxDrug(did) {
   toast("💊 Added " + fmtMed(df.g, df.b) + " to Drug Sheet!");
 }
 
+function addSecondaryDxAndSync(pt, dxId, triggerSource) {
+  const d = DX_DB.find(x => x.id === dxId);
+  if (!pt || !d) return { addedDx: false, addedDrugs: [], blockedDrugs: [], newConflicts: [] };
+  let addedDx = false;
+  if (!pt.dx.includes(dxId)) {
+    pt.dx.push(dxId); // Keep Primary Dx at index 0, append Secondary Dx cleanly!
+    addedDx = true;
+    pt.dxMeta = pt.dxMeta || {};
+    pt.dxMeta[dxId] = {
+      ts: new Date().toTimeString().slice(0, 5),
+      src: triggerSource || "Added manually as Secondary Dx"
+    };
+  }
+  const addedDrugs = [], blockedDrugs = [];
+  (d.drugs || []).forEach(did => {
+    if (pt.drugs.some(x => x.id === did)) return;
+    const ev = evalDrug(pt, did);
+    const df = DRUG_DB.find(x => x.id === did);
+    if (!df) return;
+    if (ev.lv === "red") {
+      blockedDrugs.push(`${df.g} (${ev.r[0]})`);
+    } else {
+      pt.drugs.push({ uid: "d" + Date.now() + Math.random().toString(36).slice(2, 5), id: did, dose: df.dose });
+      addedDrugs.push(df.g);
+    }
+  });
+  const newConflicts = CONFLICTS.filter(c => pt.dx.includes(c.p[0]) && pt.dx.includes(c.p[1]) && (c.p[0] === dxId || c.p[1] === dxId));
+  return { addedDx, addedDrugs, blockedDrugs, newConflicts };
+}
+
 function togDx(id) {
   const pt = getPt();
-  let added = false;
-  if (pt.dx.includes(id)) { if (pt.dx.length <= 1) return; pt.dx = pt.dx.filter(x => x !== id); }
-  else { pt.dx.unshift(id); added = true; }
-  save(); renderDx(); renderBedHome();
-  if (added) {
-    const el = $("dx-card-" + id);
-    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-    const d = DX_DB.find(x => x.id === id);
-    if (d) toast("📋 Loaded Plan & Drug Sheet: " + d.name);
+  if (pt.dx.includes(id)) {
+    if (pt.dx.length <= 1) { toast("Keep at least 1 Primary Diagnosis."); return; }
+    pt.dx = pt.dx.filter(x => x !== id);
+    save(); renderDx(); renderBedHome();
+    return;
   }
+  const res = addSecondaryDxAndSync(pt, id, "Secondary Dx added");
+  save(); renderDx(); renderBedHome();
+  const el = $("dx-card-" + id);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  const d = DX_DB.find(x => x.id === id);
+  let msg = `✅ Added 2° Dx: ${d ? d.name : id}`;
+  if (res.addedDrugs.length) msg += ` · +${res.addedDrugs.length} drugs`;
+  if (res.blockedDrugs.length) msg += ` · ⛔ ${res.blockedDrugs.length} blocked`;
+  if (res.newConflicts.length) msg += ` · ⚡ ${res.newConflicts.length} conflict!`;
+  toast(msg);
 }
+
 function togChk(k) { const pt=getPt(); pt.chk[k]=!pt.chk[k]; save(); }
 function pushDx(dxId) { const pt=getPt(), d=DX_DB.find(x=>x.id===dxId); let a=0,b=0; d.drugs.forEach(did=>{ if(pt.drugs.some(x=>x.id===did))return; if(evalDrug(pt,did).lv==="red"){b++;return;} const df=DRUG_DB.find(x=>x.id===did); if(df){pt.drugs.push({uid:"d"+Date.now()+Math.random().toString(36).slice(2,4),id:did,dose:df.dose});a++;} }); save(); renderDx(); renderBedHome(); toast(`Added ${a} drug(s)${b?` (${b} blocked!)`:""}`); }
 
 function evalDrug(pt, did, ex=null) {
-  const d=DRUG_DB.find(x=>x.id===did); if(!d)return{lv:"green",r:["OK"]};
-  const r=[]; let lv="green"; const c=crcl(pt), alg=(pt.hx.alg||"").toLowerCase();
-  const others=pt.drugs.filter(x=>x.uid!==ex).map(x=>DRUG_DB.find(y=>y.id===x.id)).filter(Boolean);
-  if(d.pen&&alg.includes("penicillin")){lv="red";r.push(`ALLERGY: "${pt.hx.alg}"!`);}
-  if(d.hfr&&(pt.dx.includes("cardiogenic_shock")||pt.dx.includes("stemi")||pt.dx.includes("adhf")||pt.hx.pmh.includes("HFrEF")||pt.hx.pmh.includes("IHD / CAD"))){lv="red";r.push("CONTRAINDICATED (ESC 2024): Class IC in HFrEF/CAD!");}
-  if(d.bld&&pt.dx.includes("ugib")){lv="red";r.push("CONTRAINDICATED: Active UGIB.");}
-  if(d.qt&&pt.qtc>=500){lv="red";r.push(`QTc DANGER (${pt.qtc}ms ≥ 500ms)!`);}
-  if(d.ren&&(c<50||pt.hx.pmh.includes("CKD"))){if(lv!=="red")lv="amber";r.push(`Renal adjust needed (CrCl ${c}).`);}
-  if(d.neph&&(pt.dx.includes("aki")||c<50)){if(lv!=="red")lv="amber";r.push("Nephrotoxin Alert in AKI.");}
-  for(const o of others) for(const [a,b,m] of YSITE) if((d.y===a&&o.y===b)||(d.y===b&&o.y===a)){if(lv!=="red")lv="amber";r.push(`Y-Site with ${o.g}: ${m}`);}
-  if(!r.length) r.push("Safe for this patient's Hx, Allergies, CrCl, QTc & lines.");
-  return{lv,r};
+  const d = DRUG_DB.find(x => x.id === did);
+  if (!d) return { lv: "green", r: ["OK"] };
+  const r = []; let lv = "green";
+  const c = crcl(pt), alg = (pt.hx.alg || "").toLowerCase();
+  const others = pt.drugs.filter(x => x.uid !== ex).map(x => DRUG_DB.find(y => y.id === x.id)).filter(Boolean);
+  const activeBleedDx = ["ugib","ich_sah","hemorrhagic_shock","massive_hemoptysis","pph","dah_vasculitis","itp_bleed"].filter(x => pt.dx.includes(x));
+
+  if (d.pen && alg.includes("penicillin")) { lv = "red"; r.push(`ALLERGY: "${pt.hx.alg}"!`); }
+  if (d.hfr && (pt.dx.includes("cardiogenic_shock") || pt.dx.includes("stemi") || pt.dx.includes("adhf") || pt.hx.pmh.includes("HFrEF") || pt.hx.pmh.includes("IHD / CAD"))) {
+    lv = "red"; r.push("CONTRAINDICATED (ESC 2024): Class IC in HFrEF/CAD!");
+  }
+  if (d.bld && activeBleedDx.length) {
+    lv = "red"; r.push(`CONTRAINDICATED: Active Bleed (${activeBleedDx.join(", ").toUpperCase()})!`);
+  }
+  if ((did === "ufh" || did === "enox") && pt.dx.includes("hit")) {
+    lv = "red"; r.push("CONTRAINDICATED: Heparin/LMWH strictly forbidden in HIT — use Argatroban!");
+  }
+  if (did === "aspirin" && pt.dx.includes("thyroid_storm")) {
+    lv = "red"; r.push("CONTRAINDICATED: Aspirin displaces free T4 in Thyroid Storm!");
+  }
+  if ((did === "methylpred" || did === "hydrocort" || did === "dexa") && pt.dx.includes("scleroderma_renal")) {
+    lv = "red"; r.push("CONTRAINDICATED: Steroids worsen Scleroderma Renal Crisis — use Captopril!");
+  }
+  if (d.qt && pt.qtc >= 500) { lv = "red"; r.push(`QTc DANGER (${pt.qtc}ms ≥ 500ms)!`); }
+  if (d.ren && (c < 50 || pt.hx.pmh.includes("CKD"))) { if (lv !== "red") lv = "amber"; r.push(`Renal adjust needed (CrCl ${c}).`); }
+  if (d.neph && (pt.dx.includes("aki") || c < 50)) { if (lv !== "red") lv = "amber"; r.push("Nephrotoxin Alert in AKI."); }
+  for (const o of others) {
+    for (const [a, b, m] of YSITE) {
+      if ((d.y === a && o.y === b) || (d.y === b && o.y === a)) {
+        if (lv !== "red") lv = "amber";
+        r.push(`Y-Site with ${o.g}: ${m}`);
+      }
+    }
+  }
+  if (!r.length) r.push("Safe for this patient's Primary + Secondary Dx, Allergies, CrCl, QTc & lines.");
+  return { lv, r };
 }
+
 function renderDrugs() {
   const pt=getPt();
   $("rx-pend").innerHTML=pt.orders.filter(o=>!o.done&&o.drugId).map(o=>`<div class="alert-box al-amber" style="display:flex;justify-content:space-between;align-items:center;"><span>📝 ${o.text}</span><button class="btn btn-em btn-xs" onclick="applyRO('${pt.id}','${o.id}')">Apply</button></div>`).join("");
@@ -2470,13 +2549,132 @@ function drawWave(id) {
   renderFrame();
 }
 
-function renderEvents() {
-  const pt=getPt(), ev=PLAYBOOKS.find(x=>x.id===S.evId)||PLAYBOOKS[0];
-  $("ev-pills").innerHTML=PLAYBOOKS.map(e=>`<button class="chip ${S.evId===e.id?'active':''}" onclick="S.evId='${e.id}';renderEvents();">${e.ico} ${e.name}</button>`).join("");
-  $("ev-pb").innerHTML=`<div style="display:flex;flex-direction:column;gap:5px;margin-bottom:8px;">${ev.steps.map(s=>`<label class="chk-row"><input type="checkbox" class="ev-ck" value="${s}"><span>${s}</span></label>`).join("")}</div><div style="display:flex;gap:6px;"><input id="ev-out" type="text" placeholder="Outcome..." style="flex:1;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:7px;"><button class="btn btn-em btn-sm" onclick="saveEv()">✓ Log</button></div>`;
-  $("ev-list").innerHTML=pt.events.length?pt.events.map(e=>`<div class="list-row" style="flex-direction:column;align-items:flex-start;gap:2px;"><div style="display:flex;justify-content:space-between;width:100%;"><strong>${e.ico} ${e.name}</strong><span class="pill pill-amber">${e.ts}</span></div><div style="font-size:12px;">${e.act} → <strong style="color:var(--emerald);">${e.out}</strong></div></div>`).join(""):`<div style="font-size:12px;color:var(--muted);">No events logged yet.</div>`;
+const EVENT_SUGGESTED_DX = {
+  desat:   ["ards","tension_ptx","adhf","massive_pe","severe_cap_vap","aecopd","status_asthmaticus","massive_hemoptysis"],
+  hypotn:  ["septic_shock","cardiogenic_shock","hemorrhagic_shock","tamponade","massive_pe","anaphylaxis","adrenal_crisis"],
+  arrhyth: ["af_rvr","stemi","tca_od","thyroid_storm"],
+  fever:   ["septic_shock","febrile_neutropenia","meningitis","nsti_fournier","peritonitis_leak","crs_icans","hlh","mas"],
+  neuro:   ["tbi_icp","ischemic_stroke","ich_sah","status_epilepticus","meningitis","alf","dka","hhs","myxedema_coma"],
+  olig:    ["aki","acs_abd","hrs","septic_shock","tls","scleroderma_renal"]
+};
+
+const VOICE_DX_KEYWORDS = [
+  [/af\b|atrial fib|rvr|svt|vt\b|arrhythm/i, "af_rvr"],
+  [/pneumothorax|ptx|tension/i, "tension_ptx"],
+  [/ards|hypox|desat/i, "ards"],
+  [/edema|adhf|flash pulm/i, "adhf"],
+  [/pe\b|embolism/i, "massive_pe"],
+  [/tamponade|pericard/i, "tamponade"],
+  [/septic|sepsis|fever spike/i, "septic_shock"],
+  [/cardiogenic/i, "cardiogenic_shock"],
+  [/stemi|mi\b|acs\b|infarct/i, "stemi"],
+  [/bleed|ugib|hematemesis|melena|varic/i, "ugib"],
+  [/hemorrhag|massive bleed|mtp/i, "hemorrhagic_shock"],
+  [/aki\b|oligur|anur|renal fail/i, "aki"],
+  [/dka\b|ketoacid/i, "dka"],
+  [/hhs\b|hyperosmolar/i, "hhs"],
+  [/seizure|epilept|convuls/i, "status_epilepticus"],
+  [/stroke|ischemic/i, "ischemic_stroke"],
+  [/ich\b|sah\b|intracranial|subarach/i, "ich_sah"],
+  [/icp|herniat|tbi/i, "tbi_icp"],
+  [/meningit|encephalit/i, "meningitis"],
+  [/neutropen/i, "febrile_neutropenia"],
+  [/tls\b|tumor lysis/i, "tls"],
+  [/dic\b|coagulopath/i, "dic"],
+  [/ttp\b|schistocyt/i, "ttp_tma"],
+  [/hit\b|heparin.*thromb/i, "hit"],
+  [/caps\b|antiphospholipid/i, "caps"],
+  [/alveolar hem|dah\b|vasculit/i, "dah_vasculitis"],
+  [/compartment|iap/i, "acs_abd"],
+  [/leak|peritonit/i, "peritonitis_leak"],
+  [/eclamp|preeclamp/i, "preeclampsia_eclampsia"],
+  [/hellp/i, "hellp"],
+  [/pph\b|postpartum/i, "pph"],
+  [/anaphylax/i, "anaphylaxis"],
+  [/thyroid storm/i, "thyroid_storm"],
+  [/adrenal/i, "adrenal_crisis"],
+  [/liver fail|alf\b|encephalopath/i, "alf"],
+  [/pancreatit/i, "severe_pancreatitis"]
+];
+
+function detectDxFromText(txt) {
+  for (const [rx, id] of VOICE_DX_KEYWORDS) {
+    if (rx.test(txt)) return id;
+  }
+  const low = txt.toLowerCase();
+  const hit = DX_DB.find(d => low.includes(d.name.toLowerCase()));
+  return hit ? hit.id : "";
 }
-function saveEv() { const pt=getPt(), ev=PLAYBOOKS.find(x=>x.id===S.evId)||PLAYBOOKS[0]; const act=[...document.querySelectorAll(".ev-ck:checked")].map(x=>x.value).join("; ")||"Assessed"; pt.events.unshift({id:"e"+Date.now(),ts:new Date().toTimeString().slice(0,5),ico:ev.ico,name:ev.name,vit:`HR ${pt.v.hr} · MAP ${pt.v.map} · SpO₂ ${pt.v.spo2}%`,act,out:$("ev-out").value.trim()||"Stabilized"}); save(); renderEvents(); renderBedHome(); toast("Event logged!"); }
+
+function renderEvents() {
+  const pt = getPt(), ev = PLAYBOOKS.find(x => x.id === S.evId) || PLAYBOOKS[0];
+  $("ev-pills").innerHTML = PLAYBOOKS.map(e => `<button class="chip ${S.evId===e.id?'active':''}" onclick="S.evId='${e.id}';renderEvents();">${e.ico} ${e.name}</button>`).join("");
+  const sugIds = EVENT_SUGGESTED_DX[ev.id] || [];
+  const sugOpts = sugIds.map(id => DX_DB.find(x => x.id === id)).filter(Boolean);
+  const otherOpts = DX_DB.filter(x => !sugIds.includes(x.id));
+
+  $("ev-pb").innerHTML = `
+    <div style="display:flex;flex-direction:column;gap:5px;margin-bottom:8px;">
+      ${ev.steps.map(s => `<label class="chk-row"><input type="checkbox" class="ev-ck" value="${s}"><span>${s}</span></label>`).join("")}
+    </div>
+    <div style="background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.3);border-radius:10px;padding:8px 10px;margin-bottom:8px;">
+      <label style="display:block;font-size:11px;font-weight:800;color:var(--emerald);margin-bottom:5px;">🔗 AUTO-ESCALATE TO SECONDARY DIAGNOSIS (+ AUTO-UPDATE PLAN, DRUG SHEET &amp; CONFLICT CHECK)</label>
+      <select id="ev-auto-dx" style="width:100%;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:7px 9px;color:var(--text);font-size:12px;">
+        <option value="">— Event Only (No New Secondary Diagnosis) —</option>
+        <optgroup label="⚡ Most Likely for ${ev.name}">
+          ${sugOpts.map(d => `<option value="${d.id}">${d.name} (${d.gl||''})</option>`).join("")}
+        </optgroup>
+        <optgroup label="📚 All Other ICU Diagnoses">
+          ${otherOpts.map(d => `<option value="${d.id}">${d.name}</option>`).join("")}
+        </optgroup>
+      </select>
+    </div>
+    <div style="display:flex;gap:6px;">
+      <input id="ev-out" type="text" placeholder="Outcome / Response..." style="flex:1;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:7px;">
+      <button class="btn btn-em btn-sm" onclick="saveEv()">✓ Log &amp; Sync</button>
+    </div>
+  `;
+  $("ev-list").innerHTML = pt.events.length ? pt.events.map(e => `
+    <div class="list-row" style="flex-direction:column;align-items:flex-start;gap:3px;">
+      <div style="display:flex;justify-content:space-between;width:100%;">
+        <strong>${e.ico||'⚡'} ${e.name}</strong>
+        <span class="pill pill-amber">${e.ts}</span>
+      </div>
+      <div style="font-size:12px;">${e.act||''} → <strong style="color:var(--emerald);">${e.out}</strong></div>
+      ${e.dxNote ? `<div style="font-size:11px;color:#38bdf8;font-weight:700;">${e.dxNote}</div>` : ''}
+    </div>
+  `).join("") : `<div style="font-size:12px;color:var(--muted);">No acute events logged yet.</div>`;
+}
+
+function saveEv() {
+  const pt = getPt(), ev = PLAYBOOKS.find(x => x.id === S.evId) || PLAYBOOKS[0];
+  const act = [...document.querySelectorAll(".ev-ck:checked")].map(x => x.value).join("; ") || "Assessed";
+  const autoDxId = $("ev-auto-dx") ? $("ev-auto-dx").value : "";
+  let dxNote = "";
+
+  if (autoDxId) {
+    const res = addSecondaryDxAndSync(pt, autoDxId, `Event: ${ev.name}`);
+    const dObj = DX_DB.find(x => x.id === autoDxId);
+    const parts = [`🔗 Auto-added 2° Dx: ${dObj ? dObj.name : autoDxId}`];
+    if (res.addedDrugs.length) parts.push(`+${res.addedDrugs.length} drugs (${res.addedDrugs.join(", ")})`);
+    if (res.blockedDrugs.length) parts.push(`⛔ Blocked: ${res.blockedDrugs.join("; ")}`);
+    if (res.newConflicts.length) parts.push(`⚡ Conflict: ${res.newConflicts.map(c=>c.t).join(", ")}`);
+    dxNote = parts.join(" · ");
+  }
+
+  pt.events.unshift({
+    id: "e" + Date.now(),
+    ts: new Date().toTimeString().slice(0, 5),
+    ico: ev.ico,
+    name: ev.name,
+    vit: `HR ${pt.v.hr} · MAP ${pt.v.map} · SpO₂ ${pt.v.spo2}%`,
+    act,
+    out: $("ev-out").value.trim() || "Stabilized",
+    dxNote
+  });
+  save(); renderEvents(); renderBedHome();
+  toast(dxNote || "Event logged!");
+}
 
 function renderLines() {
   const pt=getPt();
@@ -2928,7 +3126,7 @@ function selectEcg(id) {
 }
 
 /* =====================================================================
-   v12.2 ANIMATION LIFECYCLE MANAGER + DYNAMIC 12-LEAD ECG ENGINE
+   v13.0 ANIMATION LIFECYCLE MANAGER + DYNAMIC 12-LEAD ECG ENGINE
    ===================================================================== */
 const V9_ANIM = { vent: null, ecg: null, pocus: null, skill: null };
 function stopAnim(k) { if (V9_ANIM[k]) { cancelAnimationFrame(V9_ANIM[k]); V9_ANIM[k] = null; } }
@@ -3215,7 +3413,7 @@ const POCUS_DB = {
 
 
 /* =====================================================================
-   v12.2 REAL CLINICAL PHOTO & VIDEO LIBRARY (100% VERIFIED MEDICAL MEDIA)
+   v13.0 REAL CLINICAL PHOTO & VIDEO LIBRARY (100% VERIFIED MEDICAL MEDIA)
    ===================================================================== */
 const REAL_MEDIA_DB = {
   // === BEDSIDE ECHO ===
@@ -4314,7 +4512,7 @@ function openPdfPreview() {
         </div>
 
         <div class="pdf-foot">
-          <span><strong>Vigil ICU v12.2</strong> · Bedside Shift Handover</span>
+          <span><strong>Vigil ICU v13.0</strong> · Bedside Shift Handover</span>
           <span>Outgoing MD: ___________________</span>
           <span>Incoming MD: ___________________</span>
         </div>
@@ -4452,7 +4650,7 @@ load(); renderHome(); renderWard();
 clearInterval(window._clk); window._clk = setInterval(tick, 1000);
 
 /* =====================================================================
-   v12.2 BEDSIDE FLOW ENGINE:
+   v13.0 BEDSIDE FLOW ENGINE:
    1. Universal Quick Jump (Spotlight)
    2. Acute Deterioration 1-Screen Rescue ("Patient Crashing Now")
    3. 1-Tap Admission Bundles
@@ -4623,10 +4821,21 @@ function addQuickVoiceEvent() {
   const pt = getPt(); if (!pt) return;
   const now = new Date();
   const ts = String(now.getHours()).padStart(2,"0") + ":" + String(now.getMinutes()).padStart(2,"0");
-  pt.events.unshift({ id: "ev" + Date.now(), ts, name: txt, out: "Logged bedside" });
+  const detId = detectDxFromText(txt);
+  let dxNote = "";
+  if (detId) {
+    const res = addSecondaryDxAndSync(pt, detId, "Voice/Text Event");
+    const dObj = DX_DB.find(x => x.id === detId);
+    const parts = [`🔗 Auto-added 2° Dx: ${dObj ? dObj.name : detId}`];
+    if (res.addedDrugs.length) parts.push(`+${res.addedDrugs.length} drugs`);
+    if (res.blockedDrugs.length) parts.push(`⛔ Blocked: ${res.blockedDrugs.join("; ")}`);
+    if (res.newConflicts.length) parts.push(`⚡ Conflict: ${res.newConflicts.map(c=>c.t).join(", ")}`);
+    dxNote = parts.join(" · ");
+  }
+  pt.events.unshift({ id: "ev" + Date.now(), ts, ico: "🎤", name: txt, act: "Bedside voice/text log", out: "Logged & synced", dxNote });
   inp.value = "";
   save(); renderEvents(); renderBedHome();
-  toast("⚡ Event logged to bed & PDF!");
+  toast(dxNote || "⚡ Event logged to bed & PDF!");
 }
 
 // --- 4. ACUTE DETERIORATION ONE-SCREEN ("PATIENT CRASHING NOW") ---
@@ -5018,7 +5227,7 @@ async function activateProCode() {
 
 
 /* =====================================================================
-   v12.2 STANDALONE 65-DIAGNOSIS ICU PLANS & DRUG SHEETS ATLAS
+   v13.0 STANDALONE 65-DIAGNOSIS ICU PLANS & DRUG SHEETS ATLAS
    (Accessible directly from Home Hub, Tools & Spotlight — works with 0 beds!)
    ===================================================================== */
 function autoLoadDxDrugs(pt, dxId) {
@@ -5132,7 +5341,7 @@ if ("serviceWorker" in navigator) {
 </div>
 
 
-<!-- SPOTLIGHT QUICK JUMP MODAL (v12.2) -->
+<!-- SPOTLIGHT QUICK JUMP MODAL (v13.0) -->
 <div id="spot-modal" class="spot-bg" onclick="if(event.target.id==='spot-modal')closeSpotlight()">
   <div class="spot-box">
     <div class="spot-in-wrap">
@@ -5144,7 +5353,7 @@ if ("serviceWorker" in navigator) {
   </div>
 </div>
 
-<!-- ACUTE DETERIORATION ONE-SCREEN SHEET ("PATIENT CRASHING NOW" v12.2) -->
+<!-- ACUTE DETERIORATION ONE-SCREEN SHEET ("PATIENT CRASHING NOW" v13.0) -->
 <div id="sh-crash" class="sheet-bg" onclick="bgClose(event,'sh-crash')">
   <div class="sheet">
     <div class="sheet-hd"><h2 style="color:#fbbf24;">⚡ Acute Deterioration — 1-Screen Rescue</h2><button class="btn btn-xs" onclick="closeSheet('sh-crash')">← Back</button></div>
