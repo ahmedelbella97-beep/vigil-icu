@@ -1,6 +1,6 @@
 {
   "name": "vigil-icu",
-  "version": "11.0.0",
+  "version": "12.0.0",
   "description": "Vigil ICU Critical Care Clinical Decision Support App (Android APK & iOS PWA)",
   "private": true,
   "scripts": {

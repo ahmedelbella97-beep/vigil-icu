@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Vigil ICU v11.0 — Bedside Critical Care OS</title>
+<title>Vigil ICU v12.0 — Bedside Critical Care OS</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Vigil ICU">
@@ -336,7 +336,7 @@
   .code-step.done .cs-txt { text-decoration: line-through; opacity: .75; }
 
 
-  /* v11.0 DYNAMIC MONITORS, ECHO/POCUS & HAND SKILLS */
+  /* v12.0 DYNAMIC MONITORS, ECHO/POCUS & HAND SKILLS */
   .mon-bar { display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
   .pocus-stage { display: grid; grid-template-columns: 1fr 1.35fr; gap: 10px; margin-bottom: 10px; align-items: stretch; }
   @media (max-width: 640px) { .pocus-stage { grid-template-columns: 1fr; } }
@@ -351,7 +351,7 @@
   .vent-ro-box strong { font-size: 14px; font-family: monospace; }
 
 
-/* === v11.0 REAL CLINICAL PHOTO & VIDEO STAGE === */
+/* === v12.0 REAL CLINICAL PHOTO & VIDEO STAGE === */
 .real-media-stage { display:flex; flex-direction:column; gap:10px; margin-bottom:10px; }
 .real-video-box { position:relative; width:100%; aspect-ratio:16/9; background:#030711; border:1px solid var(--border); border-radius:12px; overflow:hidden; }
 .real-video-box iframe, .real-video-box video { width:100%; height:100%; border:0; display:block; background:#000; }
@@ -379,7 +379,7 @@
 .media-lb img { max-width:96vw; max-height:78vh; border-radius:12px; border:1px solid rgba(148,163,184,0.35); box-shadow:0 20px 50px rgba(0,0,0,0.8); }
 .media-lb-cap { color:#e2e8f0; font-size:13px; font-weight:700; margin-top:10px; text-align:center; max-width:680px; }
 
-/* === v11.0 BEDSIDE FLOW & ZERO-FRICTION UX === */
+/* === v12.0 BEDSIDE FLOW & ZERO-FRICTION UX === */
 .sp-jump { background:rgba(14,165,233,0.16); border:1px solid rgba(56,189,248,0.45); color:#38bdf8; }
 .sp-crash { background:rgba(245,158,11,0.18); border:1px solid rgba(245,158,11,0.5); color:#fbbf24; }
 .bed-pill-bar { display:flex; gap:6px; overflow-x:auto; padding:2px 0 8px; margin-bottom:6px; scrollbar-width:none; }
@@ -418,6 +418,21 @@
 .pro-code-in:focus { border-color:#10b981; box-shadow:0 0 0 2px rgba(16,185,129,0.25); }
 .pro-status-msg { font-size:12px; font-weight:700; min-height:18px; }
 
+
+/* === v12.0 12-SPECIALTY MASTER ICU DIAGNOSIS DATABASE === */
+.dx-onco { background:rgba(168,85,247,0.18); color:#d8b4fe; border:1px solid rgba(168,85,247,0.4); }
+.dx-heme { background:rgba(225,29,72,0.18); color:#fda4af; border:1px solid rgba(225,29,72,0.4); }
+.dx-rheum { background:rgba(245,158,11,0.18); color:#fcd34d; border:1px solid rgba(245,158,11,0.4); }
+.dx-surg { background:rgba(234,88,12,0.18); color:#fdba74; border:1px solid rgba(234,88,12,0.4); }
+.dx-endo { background:rgba(20,184,166,0.18); color:#5eead4; border:1px solid rgba(20,184,166,0.4); }
+.dx-ob { background:rgba(236,72,153,0.18); color:#f9a8d4; border:1px solid rgba(236,72,153,0.4); }
+.dx-tox { background:rgba(132,204,22,0.18); color:#bef264; border:1px solid rgba(132,204,22,0.4); }
+.dx-spec-bar { display:flex; gap:5px; overflow-x:auto; padding-bottom:6px; margin-bottom:8px; scrollbar-width:none; }
+.dx-spec-bar::-webkit-scrollbar { display:none; }
+.dx-search-in { width:100%; background:var(--bg); border:1px solid var(--border); border-radius:9px; padding:8px 11px; color:var(--text); font-size:13px; margin-bottom:8px; outline:none; }
+.dx-search-in:focus { border-color:var(--emerald); }
+.dx-pitfall { font-size:11px; color:#fca5a5; background:rgba(244,63,94,0.08); border-left:3px solid #f43f5e; padding:6px 8px; border-radius:6px; margin-top:6px; }
+
 </style>
 </head>
 <body>
@@ -429,7 +444,7 @@
       <img src="data:image/jpeg;base64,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" alt="Vigil ICU Logo" style="width:100%;height:100%;object-fit:cover;display:block;">
     </div>
     <h1>Vigil ICU</h1>
-    <span class="ver-pill">v11.0</span>
+    <span class="ver-pill">v12.0</span>
   </div>
   <div class="status-pills">
     <button class="sp-btn sp-jump" onclick="openSpotlight()" title="Quick Jump (Cmd/Ctrl+K)">🔍 Jump</button>
@@ -814,7 +829,12 @@
     <div class="sheet-hd"><h2>🩺 Active Diagnoses &amp; Plans</h2><button class="btn btn-xs" onclick="closeSheet('sh-dx')">← Back</button></div>
     <div class="sheet-bd">
       <div id="dx-conflicts"></div>
-      <div class="card"><h3>+ Add / Remove Concurrent Diagnoses</h3><div id="dx-picker" style="display:flex;gap:6px;flex-wrap:wrap;"></div></div>
+      <div class="card">
+        <h3>+ Add / Remove Concurrent Diagnoses (60 ICU Conditions · 12 Specialties)</h3>
+        <input id="dx-search" class="dx-search-in" type="text" placeholder="🔍 Search any ICU diagnosis (e.g. TLS, TTP, CAPS, DKA, Eclampsia, Fournier)..." oninput="renderDx()">
+        <div id="dx-spec-bar" class="dx-spec-bar"></div>
+        <div id="dx-picker" style="display:flex;gap:6px;flex-wrap:wrap;max-height:190px;overflow-y:auto;"></div>
+      </div>
       <div id="dx-plans" style="display:flex;flex-direction:column;gap:10px;"></div>
     </div>
   </div>
@@ -1187,24 +1207,318 @@ const LAB_PANELS = [
   { id:"metab", name:"9. Metabolic / Endocrine", fields:[["RBS (mg/dL)","168"],["HbA1c %","7.4"],["TSH","2.1"],["Amylase/Lipase","65"],["Ammonia","40"]] }
 ];
 
+const DX_SPECS = [
+  { id:"all", lbl:"🏥 All (60)" },
+  { id:"shock", lbl:"🔥 Shock & Sepsis" },
+  { id:"cardio", lbl:"❤️ Cardiology" },
+  { id:"pulm", lbl:"🫁 Pulmonary" },
+  { id:"neuro", lbl:"🧠 Neuro-ICU" },
+  { id:"onco", lbl:"🧬 Oncology" },
+  { id:"heme", lbl:"🩸 Hematology" },
+  { id:"rheum", lbl:"🦴 Rheumatology" },
+  { id:"surg", lbl:"🔪 Surgical/Trauma" },
+  { id:"endo", lbl:"🧪 Endocrine" },
+  { id:"renal_gi", lbl:"💧 Renal & GI/Hep" },
+  { id:"ob", lbl:"🤰 Obstetric" },
+  { id:"tox", lbl:"☠️ Toxicology" }
+];
+
 const DX_DB = [
-  { id:"septic_shock", name:"Septic Shock", cls:"dx-cvs", gl:"SSC / SCAI 2026", hr1:["2 sets blood cultures","IV Abx <1h","Dynamic fluid check","Early NE if MAP <65"], targets:"MAP ≥65, UOP ≥0.5 mL/kg/h, Lactate ↓", drugs:["norepi","mero","vanco"] },
-  { id:"cardiogenic_shock", name:"Cardiogenic Shock", cls:"dx-cvs", gl:"SCAI 2026", hr1:["ECG <10m + Trop","Bedside Echo (EF/RV/VTI)","Norepinephrine 1st-line","Dobutamine if low CO"], targets:"MAP ≥65, CPO >0.6 W", drugs:["norepi","dobu","furo"] },
-  { id:"stemi", name:"STEMI / ACS", cls:"dx-cvs", gl:"ACC/AHA 2025", hr1:["Primary PCI <90m","Aspirin 300 + P2Y12 + UFH","O₂ only if SpO₂ <90%"], targets:"SpO₂ 92–96%, SBP <140", drugs:["aspirin","clopi","enox"] },
-  { id:"adhf", name:"ADHF / Edema", cls:"dx-cvs", gl:"ESC / ACC", hr1:["Upright + CPAP/BiPAP","IV Lasix 1–2.5x home dose","IV NTG if SBP >110","2h spot urine Na+"], targets:"Net negative balance", drugs:["furo","ntg"] },
-  { id:"af_rvr", name:"AF with RVR", cls:"dx-cvs", gl:"ESC AF-CARE 2024", hr1:["Unstable → Sync DC","Check LVEF & QTc","IV Amio if HFrEF/CAD (NO Class IC!)"], targets:"HR <110, K+ >4, Mg >2", drugs:["amio","enox"] },
-  { id:"ards", name:"ARDS (Mod/Sev)", cls:"dx-resp", gl:"ATS / ESICM", hr1:["Vt 6 mL/kg PBW","PEEP per ARDSNet","Pplat ≤30, ΔP <15","Prone if P/F <150"], targets:"SpO₂ 92–96%, Conservative fluids", drugs:["propofol","fentanyl"] },
-  { id:"aecopd", name:"AECOPD", cls:"dx-resp", gl:"GOLD", hr1:["Early BiPAP if pH <7.35","SABA+SAMA + IV Steroid","Target SpO₂ 88–92%"], targets:"SpO₂ 88–92%, Zero Auto-PEEP", drugs:["hydrocort","mero"] },
-  { id:"tbi_icp", name:"TBI / Raised ICP", cls:"dx-neuro", gl:"BTF / NCS", hr1:["HOB 30°, midline","SpO₂ ≥95%, SBP ≥110","PaCO₂ 35–38 (NO hypercapnia!)"], targets:"ICP <22, CPP 60–70", drugs:["propofol","fentanyl","pantop"] },
-  { id:"aki", name:"AKI (KDIGO)", cls:"dx-renal", gl:"KDIGO 2024/2026", hr1:["Stop nephrotoxins","Renal-adjust Abx/LMWH","Track hourly UOP & K+"], targets:"MAP ≥65, K+ <5.5", drugs:["furo"] },
-  { id:"ugib", name:"Upper GI Bleed", cls:"dx-gi", gl:"ACG / ESGE", hr1:["Transfuse if Hb <7","IV Pantoprazole 80→8mg/h","Hold ALL AC/antiplatelets","Endoscopy <12–24h"], targets:"Hb 7–9, MAP ≥65", drugs:["pantop"] }
+  // === 1. SHOCK & SEPSIS (4) ===
+  { id:"septic_shock", spec:"shock", name:"Septic Shock", cls:"dx-cvs", gl:"SSC / SCAI 2026",
+    hr1:["2 sets Blood Cultures + Lactate STAT","Broad-spectrum IV Abx < 1 hour","Balanced crystalloid (dynamic PLR/IVC check — avoid overload!)","Early Norepinephrine for MAP ≥65; add Vasopressin 0.03 U/min if NE >0.25","Hydrocortisone 200mg/day IV if refractory shock + urgent source control"],
+    targets:"MAP ≥65, UOP ≥0.5 mL/kg/h, Lactate clearance >20% q2h",
+    pitfall:"Don't blindly dump 3–4L fluid if Lung B-lines or plethoric IVC present!", drugs:["norepi","mero","vanco","hydrocort"] },
+  { id:"anaphylaxis", spec:"shock", name:"Anaphylactic Shock", cls:"dx-cvs", gl:"WAO / ERC",
+    hr1:["IM Epinephrine 0.5mg (1:1000) mid-anterolateral thigh q5m","If refractory → IV Epinephrine infusion (0.05–0.2 mcg/kg/min)","Rapid 1–2L isotonic crystalloid bolus + High-flow O₂","Early intubation if stridor/tongue/uvular edema (video laryngoscope!)","Adjuncts ONLY after Epi: Hydrocortisone 200mg IV + Diphenhydramine + Salbutamol"],
+    targets:"MAP ≥65, Airway patency, Monitor 12–24h for biphasic reaction",
+    pitfall:"NEVER delay Epinephrine to give antihistamines or steroids first!", drugs:["hydrocort"] },
+  { id:"hemorrhagic_shock", spec:"shock", name:"Hemorrhagic Shock", cls:"dx-surg", gl:"ATLS / STOP-IT",
+    hr1:["Direct pressure / Tourniquet / Pelvic binder + Immediate Surgical/IR hemostasis","Activate Massive Transfusion Protocol (1:1:1 PRBC : FFP : Platelets)","Tranexamic Acid (TXA) 1g IV over 10m → 1g over 8h (within 3h of injury)","Calcium Gluconate 1–2g IV every 4 units PRBC (keep iCa >1.1 mmol/L)","Prevent Lethal Triad: active warming (>36°C), permissive hypotension (SBP 80–90 unless TBI)"],
+    targets:"Hb 7–9, Fibrinogen >150–200, Plt >50k, iCa >1.1, Temp >36°C",
+    pitfall:"Avoid large crystalloid boluses (dilutional coagulopathy & clot pop-off!).", drugs:["norepi"] },
+  { id:"obstructive_shock", spec:"shock", name:"Obstructive Shock (PE/Tamponade/PTX)", cls:"dx-cvs", gl:"ESC / Bedside POCUS",
+    hr1:["60-sec Bedside POCUS: Subcostal Echo (Tamponade), Lung Sliding (PTX), PSAX D-sign (PE)","Tension PTX → Immediate needle decompression → Chest tube","Tamponade → Cautious preload + Urgent US-guided Pericardiocentesis","Massive PE → Norepinephrine + Systemic Thrombolysis (Alteplase 100mg/2h) or PERT","Avoid high PEEP / excessive positive pressure (crashes RV preload!)"],
+    targets:"MAP ≥65, Decompress obstruction immediately",
+    pitfall:"Aggressive fluid boluses in Massive PE over-distend RV and worsen LV filling!", drugs:["norepi","enox"] },
+
+  // === 2. CARDIOLOGY & CARDIAC ICU (7) ===
+  { id:"cardiogenic_shock", spec:"cardio", name:"Cardiogenic Shock", cls:"dx-cvs", gl:"SCAI 2026",
+    hr1:["12-Lead ECG <10m + High-sens Troponin + Urgent Cath Lab if ACS","Bedside Echo (LVEF, RV function, VTI, mechanical complications)","Norepinephrine 1st-line vasopressor (MAP ≥65)","Add Dobutamine (or Milrinone) if cold/low cardiac output","Early Mechanical Circulatory Support (IABP / Impella / VA-ECMO) if SCAI D–E"],
+    targets:"MAP ≥65, CPO >0.6 W, Lactate ↓, UOP ≥0.5 mL/kg/h",
+    pitfall:"Avoid beta-blockers and large fluid boluses; watch for worsening arrhythmias.", drugs:["norepi","dobu","furo"] },
+  { id:"stemi", spec:"cardio", name:"STEMI / High-Risk ACS", cls:"dx-cvs", gl:"ACC/AHA 2025",
+    hr1:["Primary PCI <90m (or Fibrinolysis <30m if PCI >120m away)","Aspirin 300mg chew + P2Y12 (Ticagrelor 180mg or Clopidogrel 600mg) + UFH/Enoxaparin","O₂ ONLY if SpO₂ <90%; IV Morphine/Fentanyl only for refractory pain","High-intensity Statin (Atorvastatin 80mg) + Telemetry + K⁺ >4.0, Mg²⁺ >2.0","Right-sided ECG (V4R) in Inferior STEMI before giving Nitroglycerin!"],
+    targets:"SpO₂ 92–96%, Pain-free, TIMI-3 flow, SBP 100–140",
+    pitfall:"NEVER give Nitroglycerin in Inferior/RV STEMI or after PDE5 inhibitors!", drugs:["aspirin","clopi","enox"] },
+  { id:"adhf", spec:"cardio", name:"ADHF / Flash Pulm Edema", cls:"dx-cvs", gl:"ESC / ACC",
+    hr1:["Sit upright + Immediate CPAP/BiPAP NIV (reduces preload & work of breathing)","IV Furosemide 1–2.5× home oral dose (or 40–80mg IV naive); add Thiazide if resistant","High-dose IV Nitroglycerin (if SBP >110) — fastest preload/afterload drop!","Check 2h spot urine Na⁺ (>50–70 mEq/L) & hourly UOP (>100–150 mL/h)","Identify trigger: ACS, HTN crisis, AF RVR, non-compliance, infection"],
+    targets:"Net negative balance, SpO₂ >92%, Rapid dyspnea relief",
+    pitfall:"Avoid Morphine (increases intubation & mortality) and avoid excessive fluid restriction in hypotension.", drugs:["furo","ntg"] },
+  { id:"af_rvr", spec:"cardio", name:"AF with RVR / VT Storm", cls:"dx-cvs", gl:"ESC AF-CARE 2024",
+    hr1:["Unstable (BP↓, AMS, Chest Pain, Edema) → Immediate Synchronized Cardioversion!","Check LVEF & QTc before choosing antiarrhythmic","HFrEF/CAD → IV Amiodarone 150mg/10m then 1mg/min (NO Class IC Flecainide!)","Preserved EF → IV Metoprolol/Esmolol or Diltiazem; Digoxin adjunct if hypotensive","Replete K⁺ >4.0 & MgSO₄ 2g IV; Anticoagulate per CHA₂DS₂-VASc"],
+    targets:"HR <110 bpm, K⁺ >4.0, Mg²⁺ >2.0, Stroke prevention",
+    pitfall:"NEVER give Verapamil/Diltiazem/Beta-blockers in WPW pre-excited AF or decompensated HFrEF!", drugs:["amio","enox"] },
+  { id:"aortic_dissection", spec:"cardio", name:"Acute Aortic Dissection / HTN Emerg", cls:"dx-cvs", gl:"ACC/AHA Aortic",
+    hr1:["Anti-impulse therapy FIRST: IV Esmolol or Labetalol to HR < 60 bpm BEFORE vasodilators!","Then add IV Nicardipine or Clevidipine to SBP 100–120 mmHg within 20 min","IV Fentanyl/Morphine for severe tearing pain (blunts sympathetic surge)","STAT CT Angiogram Chest/Abdomen + Type & Cross 6 units PRBC","Type A (ascending) → Emergent Cardiothoracic Surgery; Type B → ICU medical / TEVAR"],
+    targets:"HR <60 bpm, SBP 100–120 mmHg, Pain controlled",
+    pitfall:"NEVER give pure vasodilators (Nitroprusside/NTG) BEFORE beta-blockade — reflex tachycardia tears aorta further!", drugs:["fentanyl"] },
+  { id:"massive_pe", spec:"cardio", name:"Massive / Submassive PE", cls:"dx-cvs", gl:"ESC PE Guidelines",
+    hr1:["Immediate Anticoagulation (UFH bolus 80 U/kg → 18 U/kg/h or LMWH) unless bleeding","Massive PE (SBP <90) → Systemic Thrombolysis (Alteplase 100mg IV over 2h) or Catheter Thrombectomy","Bedside Echo: RV:LV >1.0, D-sign, McConnell's sign, TAPSE <17mm","Norepinephrine 1st-line for MAP ≥65; keep fluid boluses TINY (≤250–500mL max!)","Avoid intubation if possible (induction crashes RV → arrest!); if needed, use Etomidate/Ketamine + NE ready"],
+    targets:"MAP ≥65, SpO₂ ≥92%, RV unloading",
+    pitfall:"Intubating a massive PE patient without vasopressors running often triggers immediate cardiac arrest!", drugs:["norepi","enox"] },
+  { id:"tamponade", spec:"cardio", name:"Cardiac Tamponade", cls:"dx-cvs", gl:"ESC Pericardial",
+    hr1:["Confirm on Subcostal/Apical Echo: circumferential effusion + RV diastolic collapse + plethoric IVC","Urgent US-guided Pericardiocentesis (leave 8Fr pigtail drain!)","Maintain preload with cautious IV crystalloid (250–500mL) + Norepinephrine bridge","AVOID positive-pressure intubation until drained (reduces venous return catastrophically!)","Send pericardial fluid for cytology, AFB/TB, Gram stain, culture"],
+    targets:"Immediate hemodynamic restoration (even 50–100mL drainage helps!)",
+    pitfall:"Avoid diuretics and vasodilators — they collapse preload and cause PEA arrest!", drugs:["norepi"] },
+
+  // === 3. PULMONARY & RESPIRATORY ICU (6) ===
+  { id:"ards", spec:"pulm", name:"ARDS (Moderate / Severe)", cls:"dx-resp", gl:"ATS / ESICM 2024",
+    hr1:["Lung-Protective Ventilation: Vt 6 mL/kg PBW, Pplat ≤30 cmH₂O, Driving Pressure (Pplat−PEEP) <15","Titrate PEEP per ARDSNet table; target SpO₂ 92–96% (PaO₂ 55–80)","Prone Positioning ≥16 hours/day if PaO₂/FiO₂ <150 mmHg!","Conservative fluid strategy once out of shock (Lasix to even/negative balance)","Short-course Cisatracurium/Atracurium if severe dyssynchrony; evaluate VV-ECMO if P/F <80"],
+    targets:"Pplat ≤30, ΔP <15, SpO₂ 92–96%, pH ≥7.25",
+    pitfall:"Calculate Vt strictly on Predicted Body Weight (Height), NEVER actual obese weight!", drugs:["propofol","fentanyl"] },
+  { id:"aecopd", spec:"pulm", name:"AECOPD / Hypercapnic RF", cls:"dx-resp", gl:"GOLD 2025",
+    hr1:["Start BiPAP NIV immediately if pH 7.25–7.35 (IPAP 12–16 / EPAP 5–6 cmH₂O)","Controlled O₂ ONLY — target SpO₂ 88–92% (excess O₂ worsens V/Q & CO₂ narcosis!)","Nebulized Salbutamol + Ipratropium q4h + IV Hydrocortisone 100mg q8h (or Methylpred 40mg)","Empiric antibiotics if increased sputum purulence or requiring NIV/MV","If intubated: low RR (10–14), long expiratory time (I:E 1:4) to prevent Auto-PEEP!"],
+    targets:"SpO₂ 88–92%, pH >7.30, Zero Auto-PEEP",
+    pitfall:"High respiratory rate on ventilator causes lethal breath-stacking / Auto-PEEP hypotension!", drugs:["hydrocort","mero"] },
+  { id:"status_asthmaticus", spec:"pulm", name:"Status Asthmaticus", cls:"dx-resp", gl:"GINA / ICU Airway",
+    hr1:["Continuous nebulized Salbutamol (10–15 mg/h) + Ipratropium 0.5mg q20m ×3","IV Methylprednisolone 60–125mg STAT + IV Magnesium Sulfate 2g over 20m","Ketamine infusion (0.5–1 mg/kg/h) for bronchodilation & sedation if agitated","AVOID intubation unless silent chest/exhaustion/hypoxia — use Ketamine RSI + large ETT (8.0+)","Vent settings: RR 8–12, Vt 6–8 mL/kg, High flow (80–100 L/m), PEEP 0–5, Permissive hypercapnia!"],
+    targets:"Avoid dynamic hyperinflation (Pplat <30, ignore high Ppeak if Pplat OK)",
+    pitfall:"NEVER chase normal PaCO₂ by raising RR — causes severe Auto-PEEP and PEA arrest!", drugs:["hydrocort"] },
+  { id:"severe_cap_vap", spec:"pulm", name:"Severe CAP / HAP / VAP", cls:"dx-resp", gl:"ATS / IDSA",
+    hr1:["Blood cultures ×2 + Sputum/ETA Gram stain & culture + Respiratory viral PCR","Severe CAP: Ceftriaxone/Cefotaxime + Azithromycin (or Respiratory Fluoroquinolone)","HAP/VAP: Anti-pseudomonal Beta-lactam (Meropenem / Pip-Tazo / Cefepime) + Vancomycin/Linezolid","IV Hydrocortisone 200mg/day (CAPE COD) in severe CAP requiring ICU/O₂","High-flow Nasal Cannula (HFNC) or early intubation if ROX index <3.85"],
+    targets:"SpO₂ ≥92%, De-escalate Abx at 48–72h per cultures",
+    pitfall:"Always cover MRSA & Pseudomonas in ICU-acquired VAP or recent IV antibiotics.", drugs:["mero","vanco","hydrocort"] },
+  { id:"massive_hemoptysis", spec:"pulm", name:"Massive Hemoptysis (>100mL/h)", cls:"dx-resp", gl:"CHEST Airway",
+    hr1:["POSITION BLEEDING LUNG DOWN (lateral decubitus) to protect the good lung!","Intubate early with LARGE ETT (≥8.0–8.5 mm) for therapeutic bronchoscopy","Reverse ALL anticoagulants/coagulopathy + Nebulized/IV Tranexamic Acid (TXA)","Urgent Bronchoscopy (clot extraction, iced saline, bronchial blocker) + CT Angiogram","Definitive treatment: Interventional Radiology Bronchial Artery Embolization (BAE)"],
+    targets:"Protect non-bleeding lung, Hb >8, Emergent BAE",
+    pitfall:"Patients die of ASPHYXIATION from blood flooding airways, not exsanguination — secure large ETT early!", drugs:["fentanyl"] },
+  { id:"tension_ptx", spec:"pulm", name:"Tension Pneumothorax", cls:"dx-resp", gl:"ATLS 10th Ed",
+    hr1:["Clinical/POCUS diagnosis (Absent lung sliding + Barcode + Hypotension) — DO NOT WAIT FOR CXR!","Immediate Needle/Finger Decompression (4th–5th ICS Anterior/Mid-Axillary Line or 2nd ICS MCL)","Follow immediately with Chest Tube (28–32Fr) or Pigtail connected to underwater seal","High-flow 100% O₂ + Re-evaluate hemodynamics & ventilator peak pressures","Confirm lung re-expansion & tube position on CXR after stabilization"],
+    targets:"Immediate hemodynamic recovery, full lung re-expansion",
+    pitfall:"Never wait for a portable chest X-ray in a hypotensive patient with absent breath sounds/sliding!", drugs:["fentanyl"] },
+
+  // === 4. NEURO-ICU (6) ===
+  { id:"tbi_icp", spec:"neuro", name:"TBI / Raised ICP & Herniation", cls:"dx-neuro", gl:"BTF / NCS",
+    hr1:["HOB 30°, head strictly midline, loosen cervical collar/ETT ties","Prevent secondary injury: SpO₂ ≥95%, SBP ≥110 (MAP ≥80), Temp <37.5°C, Na⁺ 140–150","Osmotherapy for crisis: Hypertonic Saline 3% (250mL) or 23.4% (30mL central) OR Mannitol 0.5–1 g/kg","Target PaCO₂ 35–38 mmHg (brief hyperventilation 30–32 ONLY for active herniation!)","Deep sedation (Propofol + Fentanyl) + Levetiracetam 7d seizure prophylaxis + Urgent Neurosurgery"],
+    targets:"ICP <22 mmHg, CPP 60–70 mmHg, Na⁺ 145–155 if edema",
+    pitfall:"NEVER give hypotonic fluids (D5W/0.45% NS), NEVER allow hypoxia or hypotension (doubles mortality)!", drugs:["propofol","fentanyl","pantop"] },
+  { id:"ischemic_stroke", spec:"neuro", name:"Acute Ischemic Stroke / Post-tPA", cls:"dx-neuro", gl:"AHA/ASA Stroke",
+    hr1:["STAT Non-contrast CT Head + CTA Head/Neck (rule out bleed & check LVO for Thrombectomy <24h)","IV Thrombolysis (Alteplase 0.9mg/kg or Tenecteplase 0.25mg/kg) if <4.5h & no contraindications","BP Target: <185/110 before tPA → keep <180/105 for 24h; if NO tPA, allow permissive HTN up to 220/120!","Neuro checks q15m ×2h → q30m ×6h; watch for malignant MCA edema (decompressive hemicraniectomy)","Keep Glucose 140–180, Temp <37.5°C, NPO until swallow screen; NO Aspirin/Heparin for 24h post-tPA!"],
+    targets:"BP <180/105 (post-tPA), Glucose 140–180, Normothermia",
+    pitfall:"Dropping BP too aggressively in non-tPA stroke extends the ischemic penumbra!", drugs:["pantop"] },
+  { id:"ich_sah", spec:"neuro", name:"ICH / Subarachnoid Hemorrhage (SAH)", cls:"dx-neuro", gl:"AHA ICH / SAH",
+    hr1:["Immediate Anticoagulation Reversal (4F-PCC + Vit K for Warfarin; Andexanet/PCC for DOAC; Protamine for UFH)","BP Control: IV Nicardipine/Labetalol smoothly to SBP 130–140 mmHg (ICH) or <160 (unsecured SAH aneurysm)","Urgent Neurosurgery: EVD for hydrocephalus; Coiling/Clipping <24h for SAH","SAH Vasospasm Prevention: Nimodipine 60mg PO/NG q4h ×21d + Euvolemia (avoid hypovolemia!)","Daily TCD monitoring & watch for SIADH / Cerebral Salt Wasting hyponatremia"],
+    targets:"SBP 130–140 (ICH), Euvolemia + Nimodipine (SAH), INR <1.3",
+    pitfall:"Avoid sudden SBP drops >60 mmHg in 1h; NEVER omit Nimodipine in aneurysmal SAH!", drugs:["pantop"] },
+  { id:"status_epilepticus", spec:"neuro", name:"Status Epilepticus", cls:"dx-neuro", gl:"AES / NCS",
+    hr1:["0–5m: ABCs + Fingerstick Glucose (D50W + Thiamine 100mg if low) + IV Lorazepam 4mg (or IM Midazolam 10mg)","5–20m (2nd-Line Load): Levetiracetam 60mg/kg (max 4.5g) OR Valproate 40mg/kg OR Fosphenytoin 20mg PE/kg","20–40m (Refractory): Intubate + Continuous Midazolam, Propofol, or Ketamine infusion","Continuous EEG monitoring to rule out Non-Convulsive Status Epilepticus (NCSE)!","Workup cause: CT Head, Na⁺/Ca²⁺/Mg²⁺, tox screen, LP if febrile"],
+    targets:"Clinical & electrographic seizure termination (burst suppression if RSE)",
+    pitfall:"Under-dosing initial Benzodiazepines is the #1 cause of refractory status epilepticus!", drugs:["propofol"] },
+  { id:"meningitis", spec:"neuro", name:"Acute Bacterial Meningitis / Encephalitis", cls:"dx-neuro", gl:"IDSA / ESCMID",
+    hr1:["Blood cultures ×2 → Give IV Dexamethasone 10mg + Empiric IV Abx IMMEDIATELY (NEVER delay for CT/LP!)","Empiric Regimen: Ceftriaxone 2g q12h + Vancomycin + Ampicillin 2g q4h (if age >50 or immunocompromised)","Add IV Acyclovir 10mg/kg q8h if encephalopathy/temporal signs (HSV Encephalitis)","CT Head before LP ONLY if focal deficit, papilledema, seizure, GCS <10, or immunocompromised","Droplet isolation ×24h + ICU neuro-monitoring for ICP/seizures"],
+    targets:"Abx + Dexamethasone <30–60 min, Neuro stability",
+    pitfall:"Waiting for CT Head or Lumbar Puncture before giving antibiotics dramatically increases mortality!", drugs:["vanco"] },
+  { id:"myasthenic_gbs", spec:"neuro", name:"Myasthenic Crisis / GBS (Neuromuscular RF)", cls:"dx-neuro", gl:"AAN / Neuro-ICU",
+    hr1:["Serial Bedside Spirometry q2–4h: Intubate electively for '20–30–40 Rule' (FVC <20 mL/kg, NIF < −30, MEP <40)!","DO NOT wait for SpO₂ drop or hypercapnia — neuromuscular arrest is sudden!","Immunotherapy: IVIG (0.4 g/kg/day ×5d) OR Plasmapheresis (PLEX 5 sessions)","Myasthenia: Hold Pyridostigmine once intubated (reduces secretions); AVOID Aminoglycosides, Fluoroquinolones, Mg²⁺, Beta-blockers!","GBS: Watch for severe dysautonomia (wild BP/HR swings — use short-acting Esmolol/Nicardipine) + DVT prophylaxis"],
+    targets:"Early elective intubation before crash, IVIG/PLEX started",
+    pitfall:"NEVER use Succinylcholine in GBS (lethal hyperkalemia!) or high-dose Rocuronium in Myasthenia!", drugs:["enox"] },
+
+  // === 5. ONCOLOGY ICU (6) ===
+  { id:"tls", spec:"onco", name:"Tumor Lysis Syndrome (TLS)", cls:"dx-onco", gl:"Cairo-Bishop / ASCO",
+    hr1:["Aggressive IV Hydration (0.9% NS 2–3 L/m²/day — target UOP ≥100 mL/hr); NO K⁺ or Ca²⁺ in IV fluids!","Rasburicase 0.2 mg/kg IV single dose (rapidly destroys uric acid — check G6PD first!) OR Allopurinol","Treat Hyperkalemia STAT (Calcium Gluconate, Insulin+Dextrose, Salbutamol, Lokelma/Kayexalate)","Treat Hyperphosphatemia (Sevelamer) — DO NOT give IV Calcium for asymptomatic hypocalcemia (precipitates CaPO₄ in kidneys!)","Serial Labs q4–6h (K⁺, PO₄, Ca²⁺, Uric Acid, Cr, LDH) + Early CRRT/Dialysis if oliguric or K⁺ >6"],
+    targets:"UOP ≥100 mL/h, Uric acid <7, K⁺ <5.5, PO₄ <5",
+    pitfall:"Giving IV Calcium for mild asymptomatic hypocalcemia in TLS causes metastatic renal calcification!", drugs:["furo"] },
+  { id:"febrile_neutropenia", spec:"onco", name:"Febrile Neutropenia / Neutropenic Sepsis", cls:"dx-onco", gl:"IDSA / ESMO",
+    hr1:["Temp ≥38.3°C (or ≥38.0°C ×1h) + ANC <500 → IV Anti-Pseudomonal Abx WITHIN 30–60 MIN!","1st-Line: Cefepime 2g q8h OR Meropenem 1g q8h OR Piperacillin-Tazobactam 4.5g q6h","Add Vancomycin if hemodynamic instability, mucositis, catheter infection, or MRSA colonization","Blood cultures ×2 (peripheral + EVERY central line lumen) + CXR/CT Chest","Add empiric Antifungal (Caspofungin/Voriconazole) if persistent fever >4–7d; consider G-CSF"],
+    targets:"Abx <1h, MAP ≥65, Daily ANC recovery tracking",
+    pitfall:"NEVER perform rectal exams, rectal temps, or give suppositories in neutropenic patients (septic translocation)!", drugs:["mero","vanco","norepi"] },
+  { id:"malignant_hypercalcemia", spec:"onco", name:"Malignant Hypercalcemia (Ca >14)", cls:"dx-onco", gl:"Endocrine / ASCO",
+    hr1:["Aggressive IV Normal Saline (200–300 mL/hr targeting UOP 100–150 mL/h) — corrects dehydration & promotes calciuresis","IV Zoledronic Acid 4mg over 15m (or Pamidronate; use Denosumab 120mg SC if severe AKI/CrCl <30!)","IM/SC Calcitonin 4 IU/kg q12h ×48h for rapid calcium drop (works in 4–6h while bisphosphonate takes 48h)","Add IV Hydrocortisone 200–300mg/day if Lymphoma or Myeloma (blocks calcitriol)","Avoid Furosemide unless fluid-overloaded; Urgent Dialysis (low-Ca bath) if coma/arrhythmia/anuric"],
+    targets:"Corrected Ca²⁺ <11.5, Normalized QTc, Mental status recovery",
+    pitfall:"Do NOT give loop diuretics before volume resuscitation — worsens dehydration and hypercalcemia!", drugs:["hydrocort"] },
+  { id:"svc_syndrome", spec:"onco", name:"SVC Syndrome / Malignant Airway Obstruction", cls:"dx-onco", gl:"Oncologic Emergencies",
+    hr1:["Elevate HOB 45–60° + High-flow O₂ + Avoid upper-extremity IVs (use LOWER-extremity / Femoral access!)","Assess for stridor/laryngeal edema → Early awake fiberoptic intubation if airway threatened","CT Chest with contrast + Urgent Interventional Radiology Endovascular Stenting (fastest relief!)","IV Dexamethasone 4–10mg q6h (helpful in Lymphoma/Thymoma; obtain biopsy first if stable!)","Coordinate urgent Radiation Oncology / Medical Oncology (chemosensitive SCLC/Lymphoma)"],
+    targets:"Airway safety, Rapid venous decompression via stent/RT",
+    pitfall:"Avoid sedating/paralyzing patients with large anterior mediastinal mass — causes total airway/cardiac collapse!", drugs:["hydrocort"] },
+  { id:"mscc", spec:"onco", name:"Malignant Spinal Cord Compression", cls:"dx-onco", gl:"NICE / ASCO",
+    hr1:["Immediate IV Dexamethasone 10–16mg bolus → 4mg q6h (DO NOT wait for MRI if motor deficit!)","Emergent Whole-Spine MRI with contrast (<6–12h)","Strict spinal precautions + Foley catheter (check post-void residual) + Bowel regimen","Urgent Neurosurgery / Spine Surgery (decompressive laminectomy) + Radiation Oncology <24h","DVT prophylaxis (mechanical + LMWH once surgical timing clear) + GI stress ulcer prophylaxis"],
+    targets:"Preserve/restore ambulation & sphincter function",
+    pitfall:"Once complete paraplegia lasts >24–48h, recovery is rare — steroids & MRI are STAT!", drugs:["pantop","enox"] },
+  { id:"crs_icans", spec:"onco", name:"Cytokine Release Syndrome (CRS / ICANS)", cls:"dx-onco", gl:"ASTCT CAR-T",
+    hr1:["Grade CRS (Fever + Hypotension + Hypoxia) & ICE Score for ICANS neurotoxicity","Give IV Tocilizumab 8 mg/kg (max 800mg) STAT for Grade ≥2 CRS (or Grade 1 refractory)!","Add IV Dexamethasone 10mg q6h for Grade ≥2 ICANS or Tocilizumab-refractory CRS","ALWAYS co-treat with empiric broad-spectrum Abx (Meropenem/Cefepime) — indistinguishable from septic shock!","Norepinephrine for MAP ≥65 + Levetiracetam seizure prophylaxis if ICANS"],
+    targets:"Temp normalization, MAP ≥65, ICE score 10/10",
+    pitfall:"Tocilizumab does NOT cross the blood-brain barrier — isolated ICANS requires Dexamethasone, NOT Tocilizumab!", drugs:["norepi","mero"] },
+
+  // === 6. HEMATOLOGY ICU (6) ===
+  { id:"dic", spec:"heme", name:"DIC (Disseminated Intravascular Coag)", cls:"dx-heme", gl:"ISTH DIC Score",
+    hr1:["TREAT THE UNDERLYING TRIGGER IMMEDIATELY (Sepsis, Trauma, OB Abruption, APL M3 Leukemia!)","Calculate ISTH Score: Platelets, D-dimer/FDP, PT/INR, Fibrinogen","Bleeding or high-risk procedure → Transfuse Platelets (keep >50k), Cryoprecipitate (Fibrinogen >150), FFP (15 mL/kg)","Non-bleeding / thrombotic DIC → Prophylactic/therapeutic Heparin (do NOT transfuse products just for lab numbers!)","If Acute Promyelocytic Leukemia (APL) suspected → Start ATRA immediately!"],
+    targets:"Stop bleeding, Fibrinogen >150, Plt >50k (if bleeding)",
+    pitfall:"Avoid Tranexamic Acid (TXA) in typical DIC unless hyperfibrinolytic bleeding (causes fatal thrombosis)!", drugs:["enox"] },
+  { id:"ttp_tma", spec:"heme", name:"TTP / HUS (Microangiopathic Hemolysis)", cls:"dx-heme", gl:"ISTH TTP",
+    hr1:["Classic pentad rarely complete — MAHA (Schistocytes + ↑LDH + ↓Haptoglobin) + Thrombocytopenia = TTP until proven otherwise!","Calculate PLASMIC Score (≥6 = high risk) + Send ADAMTS13 level BEFORE Plasma Exchange","INITIATE EMERGENT PLASMA EXCHANGE (PLEX) IMMEDIATELY (give FFP bridge if PLEX delayed!)","Start IV Methylprednisolone 1g/day ×3d (or Prednisone 1mg/kg) + Caplacizumab / Rituximab","NEVER TRANSFUSE PLATELETS unless life-threatening CNS/major bleed (fuels microvascular clots!)"],
+    targets:"Platelets >150k ×2 consecutive days, LDH normalizing",
+    pitfall:"PLATELET TRANSFUSION IS CONTRAINDICATED IN TTP — it feeds fatal microthrombi in brain & heart!", drugs:["hydrocort"] },
+  { id:"sickle_acs", spec:"heme", name:"Sickle Cell Acute Chest Syndrome", cls:"dx-heme", gl:"ASH Sickle Cell",
+    hr1:["High-flow O₂ (target SpO₂ ≥95%) + Incentive spirometry + Avoid oversedation/hypoventilation","Multimodal IV Analgesia (PCA Opioids + Acetaminophen) — pain causes splinting & worsening hypoxia!","Empiric Antibiotics ALWAYS: Ceftriaxone + Azithromycin (cover atypicals + S. pneumoniae)","Simple PRBC transfusion (if Hb <9, target Hb 10) OR Urgent Red Cell Exchange Transfusion (if severe/multilobar/HbS >30%)","Cautious isotonic fluids (1–1.5× maintenance — avoid pulmonary edema!) + DVT prophylaxis"],
+    targets:"SpO₂ ≥95%, Hb ~10 (NEVER >11!), HbS <30%",
+    pitfall:"NEVER transfuse Hb above 11 g/dL (hyperviscosity stroke!) and avoid excessive normal saline!", drugs:["fentanyl","enox"] },
+  { id:"hit", spec:"heme", name:"HIT (Heparin-Induced Thrombocytopenia)", cls:"dx-heme", gl:"ASH HIT",
+    hr1:["Calculate 4Ts Score (≥4 = Intermediate/High risk) + Send PF4-Heparin ELISA + SRA","STOP ALL HEPARIN IMMEDIATELY (UFH, LMWH, heparin flushes, heparin-coated lines!)","Start NON-HEPARIN Anticoagulant STAT: Argatroban (preferred in AKI) or Bivalirudin or Fondaparinux","Bilateral Lower Extremity DVT Ultrasound (50% have silent thrombosis!)","DO NOT start Warfarin until Platelets >150k (causes venous limb gangrene!), NO routine platelet transfusion!"],
+    targets:"aPTT 1.5–3× baseline (Argatroban), Platelets >150k before Warfarin",
+    pitfall:"Starting Warfarin while platelets are still low precipitates catastrophic skin necrosis / limb gangrene!", drugs:[] },
+  { id:"itp_bleed", spec:"heme", name:"Severe ITP / Life-Threatening Bleed", cls:"dx-heme", gl:"ASH ITP",
+    hr1:["Life-threatening bleed (ICH, GI, Plt <10k) → Triple Therapy STAT!","1. IVIG 1 g/kg/day ×1–2 days (fastest platelet rise in 12–24h)","2. IV Methylprednisolone 1g/day ×3 days (or Dexamethasone 40mg/day ×4d)","3. Continuous/bolus Platelet Transfusions (given WITH/AFTER IVIG for transient hemostasis)","Adjunct: IV Tranexamic Acid (TXA) 1g q8h + Urgent Hematology (TPO-RA / Romiplostim)"],
+    targets:"Hemostasis achieved, Platelets >30–50k (>100k for ICH)",
+    pitfall:"Platelet transfusions alone are rapidly destroyed — always pair with IVIG + High-dose Steroids!", drugs:["hydrocort"] },
+  { id:"hlh", spec:"heme", name:"HLH (Hemophagocytic Lymphohistiocytosis)", cls:"dx-heme", gl:"HLH-2004 / HScore",
+    hr1:["Suspect in persistent high fever + cytopenias + Ferritin >5,000–10,000 + ↑Triglycerides + ↓Fibrinogen + Splenomegaly","Calculate HScore + Check sIL-2R (CD25), EBV/CMV PCR, Bone Marrow Biopsy","Urgent Hematology Consult: High-dose IV Dexamethasone (10 mg/m²/day) ± Etoposide (HLH-94)","Aggressive search & treatment of trigger (EBV, Lymphoma, Sepsis, Autoimmune MAS)","ICU organ support (vasopressors, CRRT, Cryoprecipitate for Fibrinogen <150)"],
+    targets:"Ferritin ↓, Fever resolution, Organ function stabilization",
+    pitfall:"HLH mimics septic shock — check Ferritin & Fibrinogen in every refractory febrile shock patient!", drugs:["norepi","hydrocort"] },
+
+  // === 7. RHEUMATOLOGY & AUTOIMMUNE ICU (5) ===
+  { id:"caps", spec:"rheum", name:"Catastrophic APS (CAPS)", cls:"dx-rheum", gl:"CAPS Registry",
+    hr1:["≥3 organ thromboses in <1 week + Positive aPL antibodies → TRIPLE THERAPY STAT!","1. Therapeutic IV Unfractionated Heparin (UFH) anticoagulation immediately","2. Pulse IV Methylprednisolone 500–1,000 mg/day ×3–5 days","3. Plasma Exchange (PLEX) AND/OR IVIG (0.4 g/kg/day ×5d)","Treat precipitating infection/trigger aggressively; consider Eculizumab/Rituximab if refractory"],
+    targets:"Halt multi-organ microthrombosis, Therapeutic aPTT",
+    pitfall:"Even with thrombocytopenia, withholding Heparin in CAPS is usually fatal!", drugs:["hydrocort"] },
+  { id:"dah_vasculitis", spec:"rheum", name:"Diffuse Alveolar Hemorrhage (DAH / Vasculitis)", cls:"dx-rheum", gl:"EULAR / ACR",
+    hr1:["Hemoptysis + Diffuse alveolar infiltrates + Dropping Hb + Bloody sequential BAL → Suspect ANCA Vasculitis / SLE / Goodpasture!","Pulse IV Methylprednisolone 500–1,000 mg/day ×3 days IMMEDIATELY (after ruling out pure infection)","Send ANCA (PR3/MPO), anti-GBM, ANA, dsDNA, C3/C4, Urinalysis (RBC casts!)","Urgent Rheumatology + Nephrology: Cyclophosphamide or Rituximab + Plasma Exchange (mandatory in anti-GBM!)","Lung-protective ventilation (high PEEP helps tamponade alveolar bleeding) + Correct coagulopathy"],
+    targets:"Stop alveolar bleeding, SpO₂ ≥92%, Preserve renal function",
+    pitfall:"Up to 33% of DAH patients have NO overt hemoptysis — suspect when bilateral infiltrates + sudden Hb drop!", drugs:["hydrocort"] },
+  { id:"sle_crisis", spec:"rheum", name:"Severe SLE Flare / Neuropsychiatric Lupus", cls:"dx-rheum", gl:"EULAR SLE",
+    hr1:["Rule out infection FIRST (fever + normal/high CRP favors infection; ↑dsDNA + ↓C3/C4 favors SLE flare!)","Pulse IV Methylprednisolone 500–1,000 mg/day ×3 days for organ-threatening flare (CNS, Renal, Cardiac, DAH)","Screen for Lupus Myocarditis (Echo/Troponin), Tamponade, RPGN, Seizures/Psychosis, TTP/CAPS","Add IV Cyclophosphamide or Rituximab for severe CNS/Renal lupus + Continue Hydroxychloroquine","Infection prophylaxis & strict BP/fluid management"],
+    targets:"Organ salvage, Control inflammation without missing sepsis",
+    pitfall:"SLE patients on immunosuppression die most often from occult sepsis — always culture & cover broadly!", drugs:["hydrocort","mero"] },
+  { id:"scleroderma_renal", spec:"rheum", name:"Scleroderma Renal Crisis (SRC)", cls:"dx-rheum", gl:"EULAR SSc",
+    hr1:["Sudden malignant HTN + Rapidly rising Cr + MAHA (schistocytes) in Systemic Sclerosis","START SHORT-ACTING ACE INHIBITOR IMMEDIATELY: Captopril 12.5–25mg PO q6–8h, uptitrate rapidly!","Goal: Drop SBP by 20mmHg/day to <120/80 within 72h (continue ACEi EVEN IF Cr initially rises!)","Add IV Nicardipine or CCB ONLY as second-line if BP uncontrolled on max Captopril","AVOID High-Dose Steroids (steroids TRIGGER scleroderma renal crisis!) & avoid Beta-blockers"],
+    targets:"BP <120/80 within 72h, Renal salvage on Captopril",
+    pitfall:"NEVER stop the ACE inhibitor just because Creatinine rises — ACEi is the ONLY lifesaving therapy!", drugs:[] },
+  { id:"mas", spec:"rheum", name:"Macrophage Activation Syndrome (MAS)", cls:"dx-rheum", gl:"EULAR / ACR MAS",
+    hr1:["Severe cytokine storm in Adult Still's / SLE / sJIA: persistent fever + Ferritin >10,000 + dropping ESR + cytopenias","Pulse IV Methylprednisolone 1g/day ×3–5 days STAT","Add Anakinra (IL-1 antagonist 100mg SC/IV q6–12h) — rapid, safe, high efficacy!","Consider IVIG or Cyclosporine/Emapalumab if steroid-refractory","Co-manage shock, coagulopathy (Fibrinogen <150), and rule out concurrent infection"],
+    targets:"Ferritin ↓, Fever/shock resolution, Normalizing Plt/Fibrinogen",
+    pitfall:"A FALLING ESR in a crashing rheumatology patient is a classic red flag for MAS (fibrinogen consumption)!", drugs:["hydrocort","norepi"] },
+
+  // === 8. SURGICAL & TRAUMA ICU (6) ===
+  { id:"polytrauma", spec:"surg", name:"Polytrauma / Damage Control ICU", cls:"dx-surg", gl:"ATLS / EAST",
+    hr1:["Primary/Secondary/Tertiary Survey + Full eFAST POCUS + Pan-CT (if stable)","Damage Control Resuscitation: 1:1:1 MTP + TXA <3h + Active rewarming (>36°C) + Ca²⁺ replacement","Avoid hypotension (SBP ≥110 if TBI) & prevent Abdominal Compartment Syndrome","Early enteral nutrition, VTE prophylaxis (LMWH within 24–48h once bleeding stopped), Stress ulcer prophylaxis","Check for rhabdomyolysis (CK, K⁺, UOP) and missed compartment syndromes"],
+    targets:"Temp >36°C, pH >7.30, Lactate normalizing, Zero missed injuries",
+    pitfall:"Hypothermia + Acidosis + Coagulopathy (Lethal Triad) kills faster than the anatomic injury itself!", drugs:["norepi","fentanyl","pantop"] },
+  { id:"acs_abd", spec:"surg", name:"Abdominal Compartment Syndrome (ACS)", cls:"dx-surg", gl:"WSACS",
+    hr1:["Measure Bladder Pressure (IAP) at end-expiration supine: IAP >20 mmHg + New Organ Failure = ACS!","Immediate Non-Surgical Decompression: NG/Rectal tubes, prokinetics, drain ascites via US Paracentesis","Optimize Abdominal Wall Compliance: Deep analgesia/sedation, reverse Trendelenburg <20°, short NMB trial","STOP excess IV fluids (aim zero/negative balance + CRRT if oliguric) + Maintain APP (MAP−IAP) ≥60","Refractory IAP >20 with AKI/high airway pressures → Emergent Surgical Decompressive Laparotomy (Open Abdomen)!"],
+    targets:"IAP <15 mmHg, APP ≥60 mmHg, UOP ≥0.5 mL/kg/h",
+    pitfall:"Rising ventilator Ppeak + dropping UOP + tense belly after massive resuscitation = check Bladder IAP STAT!", drugs:["fentanyl","propofol"] },
+  { id:"nsti_fournier", spec:"surg", name:"Necrotizing Soft Tissue Infection / Fournier's", cls:"dx-surg", gl:"IDSA SSTI",
+    hr1:["EMERGENT SURGICAL DEBRIDEMENT IS THE #1 PRIORITY — DO NOT DELAY FOR CT/MRI!","Triple Empiric IV Abx STAT: Vancomycin (or Linezolid) + Meropenem (or Pip-Tazo) + Clindamycin 900mg q8h (antitoxin!)","Aggressive Septic Shock resuscitation (Norepinephrine + balanced fluids + Lactate tracking)","Consider IVIG (1g/kg day 1) if Group A Strep Toxic Shock Syndrome","Planned surgical second-look re-debridement in 12–24 hours"],
+    targets:"Immediate OR debridement, MAP ≥65, Complete source control",
+    pitfall:"Pain out of proportion to skin findings + tachycardia + Creatinine/Lactate rise = NSTI until proven otherwise!", drugs:["vanco","mero","norepi"] },
+  { id:"peritonitis_leak", spec:"surg", name:"Post-Op Anastomotic Leak / Peritonitis", cls:"dx-surg", gl:"SIS / WSES",
+    hr1:["Suspect on Post-Op Day 3–7 with new tachycardia, fever, ileus, turbid drain output, or rising CRP/Lactate","STAT CT Abdomen/Pelvis with IV + oral/rectal contrast (if stable); straight to OR if diffuse peritonitis/shock!","Broad-spectrum Intra-abdominal Abx: Meropenem or Pip-Tazo (+ Micafungin/Fluconazole if upper GI/septic shock)","NPO + NG decompression + Early Vasopressors (avoid gut edema from excess fluid!)","Urgent Surgical Washout / Diversion OR IR Percutaneous Drainage for contained abscess"],
+    targets:"Source control <6h, MAP ≥65, Lactate ↓",
+    pitfall:"Unexplained persistent tachycardia (>110) on POD 4–6 is the earliest sign of anastomotic leak!", drugs:["mero","norepi","pantop"] },
+  { id:"postop_cardiac", spec:"surg", name:"Post-Op Cardiac / CABG Vasoplegia & Bleed", cls:"dx-surg", gl:"STS / EACTS",
+    hr1:["Monitor chest tube output hourly (>200 mL/h ×2h or >400 mL in 1h → Check ACT/TEG/Coags + Call CT Surgeon!)","Sudden drop in chest tube output + ↑CVP + ↓BP = CLOTTED TUBE / POST-OP TAMPONADE (Re-open sternotomy!)","Vasoplegia (High CO, Low SVR): Norepinephrine + Vasopressin 0.03–0.04 U/min + Methylene Blue 1–2 mg/kg IV","Keep K⁺ 4.0–4.5 & Mg²⁺ >2.0 (prevents post-op AF/VT); Epicardial pacing check (DDD/VVI rate 80–90)","Target MAP 65–75 (avoid SBP >130 to protect grafts!), Normothermia, Early extubation <6h"],
+    targets:"MAP 65–75, K⁺ 4.2, Chest tube <100 mL/h, CI >2.2",
+    pitfall:"A chest tube that suddenly STOPS draining in a hypotensive post-CABG patient means tamponade — NOT stopped bleeding!", drugs:["norepi","dobu","amio"] },
+  { id:"major_burns", spec:"surg", name:"Major Burns (>20% TBSA) / Inhalation Injury", cls:"dx-surg", gl:"ABA / Parkland",
+    hr1:["Assess Airway Early: Singed nasal hairs, carbonaceous sputum, hoarseness, facial burn → Early Intubation (uncut large ETT!)","Parkland / Modified Brooke: 2–4 mL/kg/%TBSA Lactated Ringer's (½ in first 8h from BURN TIME, ½ over next 16h)","Titrate fluids strictly to UOP 0.5 mL/kg/h (1 mL/kg/h in electrical burns) — avoid 'fluid creep'!","Check Carboxyhemoglobin (100% O₂) & Cyanide (Hydroxocobalamin 5g IV if high lactate + smoke inhalation)","Tetanus booster, IV Opioids/Ketamine, Active warming (room 30°C), Escharotomy for circumferential limb/chest burns"],
+    targets:"UOP 0.5 mL/kg/h, Temp >36.5°C, Avoid ACS & fluid creep",
+    pitfall:"Pulse oximetry reads falsely normal in Carbon Monoxide poisoning — always run Co-Oximetry ABG!", drugs:["fentanyl","pantop"] },
+
+  // === 9. ENDOCRINE & METABOLIC ICU (5) ===
+  { id:"dka", spec:"endo", name:"DKA (Diabetic Ketoacidosis)", cls:"dx-endo", gl:"ADA 2024",
+    hr1:["Fluid First: 1–1.5L Balanced Crystalloid / 0.9% NS over 1h → then 250–500 mL/h (switch to D5½NS when BG <250!)","CHECK K⁺ BEFORE INSULIN! If K⁺ <3.3 → HOLD Insulin & give KCl 20–40 mEq/h until K⁺ ≥3.3!","Regular Insulin IV infusion 0.1 U/kg/hr (no bolus needed) — target BG drop 50–75 mg/dL/hr","Check VBG/Anion Gap/Electrolytes q2–4h + Hourly fingerstick glucose","Do NOT stop IV Insulin until Anion Gap CLOSED (<12) & HCO₃⁻ ≥18 (overlap SC basal insulin 2h before stopping IV!)"],
+    targets:"AG <12, pH >7.30, K⁺ 4.0–5.0, BG 150–200 during drip",
+    pitfall:"Giving Insulin when K⁺ <3.3 causes fatal hypokalemic cardiac arrest! Never stop drip just because BG <200!", drugs:[] },
+  { id:"hhs", spec:"endo", name:"HHS (Hyperosmolar Hyperglycemic State)", cls:"dx-endo", gl:"ADA 2024",
+    hr1:["Massive Fluid Deficit (8–10 L!): Start 1–1.5L 0.9% NS in 1st hour → adjust by corrected Na⁺ & osmolality","Check K⁺ ≥3.3 before starting lower-dose IV Regular Insulin (0.05–0.1 U/kg/hr)","Target Osmolality drop ≤ 3–8 mOsm/kg/hr (keep BG 250–300 initially to prevent cerebral edema!)","Search aggressively for trigger (Infection, MI, Stroke, Steroids)","Prophylactic Anticoagulation (high thrombosis risk in severe hyperosmolality!)"],
+    targets:"Osmolality <315, Alert mental status, K⁺ 4.0–5.0",
+    pitfall:"Dropping serum osmolality too rapidly causes fatal cerebral edema and osmotic demyelination!", drugs:["enox"] },
+  { id:"thyroid_storm", spec:"endo", name:"Thyroid Storm", cls:"dx-endo", gl:"ATA / Burch-Wartofsky",
+    hr1:["1. Block Beta-Adrenergic Surge: Propranolol 60–80mg PO/NG q4–6h OR IV Esmolol drip (50–100 mcg/kg/min)","2. Block Hormone Synthesis: PTU 500–1000mg load → 250mg q4h (preferred in storm!) OR Methimazole 20mg q4–6h","3. Block Release (WAIT 1 HOUR AFTER PTU!): Lugol's Iodine 5–8 drops q6h or SSKI","4. Block T4→T3 Conversion: IV Hydrocortisone 100mg q8h","Active cooling (Acetaminophen + cooling blankets — NO Aspirin!) + Treat underlying trigger"],
+    targets:"HR <100, Temp <37.5°C, Hemodynamic stability",
+    pitfall:"NEVER give Iodine BEFORE PTU/Methimazole (Jod-Basedow effect!), and NEVER give Aspirin (displaces free T4)!", drugs:["hydrocort"] },
+  { id:"myxedema_coma", spec:"endo", name:"Myxedema Coma", cls:"dx-endo", gl:"ATA Hypothyroid",
+    hr1:["DO NOT WAIT FOR LABS if hypothermia + coma + bradycardia + hyponatremia + hypercapnia!","Give IV Hydrocortisone 100mg q8h FIRST (covers possible concurrent adrenal insufficiency!)","IV Levothyroxine (T4) 200–400 mcg slow IV load → 50–100 mcg/day (+ optional Liothyronine T3 5–20 mcg)","Early intubation for hypoventilation/CO₂ narcosis + PASSIVE rewarming only (active warming causes vasodilation shock!)","Treat hyponatremia gently (3% NaCl only if seizing) + Empiric broad-spectrum Abx"],
+    targets:"Warming smoothly, Stable BP/Ventilation, Normalizing Na⁺",
+    pitfall:"NEVER give Levothyroxine without Hydrocortisone (triggers fatal adrenal crisis!) and avoid rapid active warming!", drugs:["hydrocort","norepi"] },
+  { id:"adrenal_crisis", spec:"endo", name:"Acute Adrenal Crisis", cls:"dx-endo", gl:"Endocrine Society",
+    hr1:["IV Hydrocortisone 100mg STAT bolus → 50mg IV q6h (or 200mg/24h continuous infusion) — DO NOT WAIT FOR CORTISOL LAB!","Rapid IV 0.9% Normal Saline (1L in 1st hour, then 2–3L/24h) + D50W if hypoglycemic","Correct hyperkalemia & hyponatremia (Na⁺ rises automatically once Hydrocortisone + NS given — cap rise ≤8 mEq/24h!)","Norepinephrine bridge if refractory hypotension","Identify & treat trigger (sepsis, abrupt steroid withdrawal, surgery, adrenal hemorrhage)"],
+    targets:"MAP ≥65, Euglycemia, Na⁺ rise ≤8 mEq/L/24h",
+    pitfall:"Never delay Hydrocortisone to run an ACTH stimulation test — treat empirically and draw baseline cortisol on the way!", drugs:["hydrocort","norepi"] },
+
+  // === 10. RENAL & GI / HEPATOLOGY ICU (5) ===
+  { id:"aki", spec:"renal_gi", name:"Severe AKI (KDIGO) / Urgent Dialysis", cls:"dx-renal", gl:"KDIGO 2024/2026",
+    hr1:["Stop ALL nephrotoxins (NSAIDs, Aminoglycosides, Contrast, ACEi/ARB) & renal-adjust Abx/LMWH","Optimize perfusion (MAP ≥65–75) + Bladder/Renal US to rule out obstruction","Check AEIOU for Urgent Dialysis/CRRT: Acidosis (pH <7.15), Electrolytes (K⁺ >6.5), Intoxications, Overload, Uremia","Furosemide Stress Test (1–1.5 mg/kg IV) if volume-overloaded (predicts progression to RRT)","Hyperkalemia Emergency: Ca Gluconate 1–2g IV + Insulin 10U + D50W + Salbutamol + Dialysis"],
+    targets:"MAP ≥65, K⁺ <5.5, pH >7.25, Euvolemia",
+    pitfall:"Avoid Pip-Tazo + Vancomycin combo (synergistic AKI) — switch to Meropenem or Cefepime!", drugs:["furo"] },
+  { id:"ugib", spec:"renal_gi", name:"Upper GI / Variceal Bleed", cls:"dx-gi", gl:"ACG / Baveno VII",
+    hr1:["2 Large-bore IVs + Restrictive Transfusion (Hb <7 g/dL, or <8 if active CAD)","IV Pantoprazole 80mg bolus → 8mg/h (or 40mg IV q12h) + Hold ALL anticoagulants/antiplatelets","If Cirrhosis/Varices suspected → Add IV Octreotide (50mcg → 50mcg/h) + Ceftriaxone 1g IV q24h!","IV Erythromycin 250mg 30m before EGD (clears blood) + Urgent Endoscopy <12h (<24h non-variceal)","Early intubation for airway protection if massive hematemesis or hepatic encephalopathy"],
+    targets:"Hb 7–9, MAP ≥65, Endoscopic hemostasis <12h",
+    pitfall:"Over-transfusing variceal bleed (Hb >9) raises portal pressure and causes re-bleeding!", drugs:["pantop"] },
+  { id:"alf", spec:"renal_gi", name:"Acute Liver Failure (ALF / HE)", cls:"dx-gi", gl:"AASLD / EASL",
+    hr1:["Start IV N-Acetylcysteine (NAC) IMMEDIATELY (helps both Paracetamol & non-Paracetamol ALF!)","Grade 3–4 Hepatic Encephalopathy → Intubate early + HOB 30° + Monitor for cerebral edema (target Na⁺ 145–150!)","Check Glucose q2h (start D10W drip for hypoglycemia!), Lactate, Ammonia, INR, Factor V","DO NOT routinely transfuse FFP for high INR unless active bleeding or invasive procedure (masks prognosis!)","Early Transplant Center contact (King's College Criteria) + Empiric Abx if worsening HE/SIRS"],
+    targets:"Na⁺ 145–150, BG 110–180, Zero cerebral herniation, Transplant eval",
+    pitfall:"Correcting INR with FFP destroys your #1 marker of liver recovery and adds volume overload!", drugs:["pantop","norepi"] },
+  { id:"severe_pancreatitis", spec:"renal_gi", name:"Severe Acute Pancreatitis", cls:"dx-gi", gl:"AGA / WATERFALL",
+    hr1:["Moderate Goal-Directed Lactated Ringer's (1.5 mL/kg/h; 10mL/kg bolus ONLY if hypovolemic — avoid aggressive overload!)","Multimodal IV Analgesia (Fentanyl/Hydromorphone) + Early Enteral Feeding (oral/NG within 24–72h)","NO Prophylactic Antibiotics! Start Meropenem ONLY for proven infected necrosis or cholangitis","ERCP <24h ONLY if concurrent acute cholangitis or persistent CBD obstruction","Monitor Bladder IAP (high risk of Abdominal Compartment Syndrome!) & Triglycerides/Ca²⁺"],
+    targets:"UOP ≥0.5 mL/kg/h, BUN ↓, Pain controlled, IAP <15",
+    pitfall:"Aggressive fluid resuscitation (>3 mL/kg/h) increases respiratory failure & ACS without reducing necrosis!", drugs:["fentanyl"] },
+  { id:"hrs", spec:"renal_gi", name:"Hepatorenal Syndrome (HRS-AKI)", cls:"dx-gi", gl:"EASL / AASLD",
+    hr1:["Rule out hypovolemia/ATN/obstruction: Hold diuretics + Albumin 20% challenge (1 g/kg/day ×2d, max 100g/d)","Start Vasoconstrictor + Albumin (20–40 g/day): Terlipressin (1mg IV q6h) OR Norepinephrine drip in ICU!","Titrate Norepinephrine to raise MAP by ≥10–15 mmHg above baseline","Diagnostic Paracentesis MANDATORY to rule out Spontaneous Bacterial Peritonitis (PMN >250 → Ceftriaxone!)","Watch closely for Terlipressin/Albumin pulmonary edema (check Lung B-lines daily!)"],
+    targets:"MAP ↑10–15 mmHg, Cr ↓ toward baseline, UOP ↑",
+    pitfall:"Never miss SBP in a cirrhotic patient with worsening AKI — tap the ascites immediately!", drugs:["norepi"] },
+
+  // === 11. OBSTETRIC ICU (4) ===
+  { id:"preeclampsia_eclampsia", spec:"ob", name:"Severe Preeclampsia / Eclampsia", cls:"dx-ob", gl:"ACOG / NICE",
+    hr1:["Left Lateral Tilt (relieves aortocaval compression!) + Protect Airway","Seizure Control/Prophylaxis: IV Magnesium Sulfate 4–6g load over 20m → 1–2 g/h infusion (keep reflexes & UOP ≥30mL/h!)","Severe HTN (≥160/110) → IV Labetalol (20→40→80mg) OR IV Hydralazine OR PO Nifedipine to <150/100 within 30–60m","Strict Fluid Restriction (~80 mL/h total — extremely high risk of Flash Pulmonary Edema!)","Definitive Cure: Urgent OB Delivery once mother stabilized; continue MgSO₄ 24h postpartum"],
+    targets:"BP 135–150 / 85–100, Zero seizures, Zero pulmonary edema",
+    pitfall:"Check patellar reflexes & RR on MgSO₄ drip — antidote for toxicity is IV Calcium Gluconate 1g!", drugs:[] },
+  { id:"hellp", spec:"ob", name:"HELLP Syndrome", cls:"dx-ob", gl:"ACOG OB-ICU",
+    hr1:["Hemolysis + Elevated Liver Enzymes + Low Platelets → Urgent OB Delivery is the only cure!","IV Magnesium Sulfate seizure prophylaxis + IV Labetalol/Nicardipine for BP <150/100","Transfuse Platelets if <50k before C-section (or <20k vaginal / active bleeding)","Severe RUQ pain + hypotension = SUBCAPSULAR LIVER HEMATOMA RUPTURE → Emergent Laparotomy/IR!","Monitor closely 48–72h postpartum (labs often nadir 24–48h AFTER delivery!)"],
+    targets:"BP <150/100, Plt >50k for surgery, Safe delivery",
+    pitfall:"Do NOT place an epidural if platelets <70–80k or rapidly falling!", drugs:[] },
+  { id:"pph", spec:"ob", name:"Postpartum Hemorrhage (PPH)", cls:"dx-ob", gl:"WHO / ACOG",
+    hr1:["Fundal massage + 2 Large-bore IVs + Activate OB Massive Transfusion Protocol (1:1:1)","Uterotonics: Oxytocin IV drip + Methylergonovine (avoid in HTN!) + Carboprost (avoid in Asthma!) + Misoprostol","Tranexamic Acid (TXA) 1g IV STAT within 3h of birth (repeat 1g at 30m if bleeding persists)","Keep Fibrinogen > 200 mg/dL (Cryoprecipitate early — pregnancy baseline is >400!) + Calcium Gluconate","Bakri Balloon tamponade → Uterine Artery Embolization → Emergent Hysterectomy if refractory"],
+    targets:"Fibrinogen >200, Hb >7–8, Uterine tone restored",
+    pitfall:"Pregnant patients compensate until losing >1.5–2L blood, then crash precipitously — watch Shock Index (HR/SBP >0.9)!", drugs:["norepi"] },
+  { id:"afe", spec:"ob", name:"Amniotic Fluid Embolism (AFE)", cls:"dx-ob", gl:"SMFM",
+    hr1:["Sudden hypoxia + cardiovascular collapse + severe DIC during labor/delivery → Call Code Blue + OB + Anesthesia!","High-quality CPR with Left Uterine Displacement; Perimortem C-Section within 4–5 min if maternal arrest!","Early Bedside Echo: RV failure → Norepinephrine + Dobutamine/Milrinone + Inhaled Nitric Oxide/Epoprostenol (avoid fluid overload!)","Massive Transfusion Protocol (1:1:1) + Early Cryoprecipitate (Fibrinogen >200) + TXA 1g IV","A-OK Adjunct option (Atropine 1mg + Ondansetron 8mg + Ketorolac 30mg) alongside standard ACLS"],
+    targets:"ROSC, RV unloading, Aggressive DIC reversal",
+    pitfall:"Massive fluid boluses worsen acute RV failure and pulmonary edema in AFE!", drugs:["norepi","dobu"] },
+
+  // === 12. TOXICOLOGY & OVERDOSE ICU (5) ===
+  { id:"organophosphate", spec:"tox", name:"Organophosphate / Cholinergic Toxicity", cls:"dx-tox", gl:"Toxicology ICU",
+    hr1:["Staff PPE + Decontaminate (remove clothes, wash skin with soap & water) + High-flow O₂","ATROPINE DOUBLING PROTOCOL: 2mg IV → double dose q3–5m (2→4→8→16mg) until LUNGS ARE DRY (bronchorrhea stops)!","Start Atropine infusion (10–20% of loading dose/hr) once lungs clear; DO NOT use pupil size/HR as endpoint!","Pralidoxime (2-PAM): 30 mg/kg IV over 30m → 8 mg/kg/h infusion (reverses nicotinic muscle weakness)","IV Benzodiazepines (Diazepam/Midazolam) for seizures/agitation; AVOID Succinylcholine (prolonged paralysis!)"],
+    targets:"Dry lungs (clear auscultation), SpO₂ ≥94%, Zero seizures",
+    pitfall:"Tachycardia is NOT a contraindication to Atropine — keep doubling Atropine until bronchial secretions dry up!", drugs:[] },
+  { id:"tca_od", spec:"tox", name:"TCA / Na⁺-Channel Blocker Overdose", cls:"dx-tox", gl:"Toxicology ICU",
+    hr1:["12-Lead ECG STAT: QRS >100ms, Terminal R wave in aVR >3mm, or Ventricular Arrhythmia = TOXIC!","IV Sodium Bicarbonate 1–2 mEq/kg rapid push q3–5m until QRS narrows (<100ms) → then infusion (target pH 7.50–7.55!)","Early intubation for coma/seizures (avoid hypercapnia — acidosis worsens TCA toxicity!)","Norepinephrine 1st-line for hypotension; IV Lidocaine (or Intralipid 20%) if refractory VT","Benzodiazepines for seizures; AVOID Class IA/IC/III antiarrhythmics (Amiodarone/Procainamide) & Physostigmine!"],
+    targets:"QRS <100ms, Arterial pH 7.50–7.55, MAP ≥65",
+    pitfall:"NEVER give Amiodarone or Procainamide for TCA-induced VT — Sodium Bicarbonate is the primary antiarrhythmic!", drugs:["norepi"] },
+  { id:"bb_ccb_od", spec:"tox", name:"Beta-Blocker / CCB Overdose", cls:"dx-tox", gl:"Tox Consensus",
+    hr1:["IV Calcium Chloride 1–2g (or Calcium Gluconate 3g) q15m + Norepinephrine / Epinephrine infusion","HIGH-DOSE INSULIN EUGLYCEMIC THERAPY (HIET): Regular Insulin 1 U/kg IV bolus → 1–10 U/kg/hr + D10W/D50W drip!","IV Glucagon 3–5mg bolus → 3–5 mg/h (especially Beta-Blocker overdose — give antiemetic!)","Atropine 1mg IV (often fails) → Transvenous Pacing if severe bradycardia; Intralipid 20% (1.5 mL/kg) if crashing","Early VA-ECMO consultation if refractory cardiogenic shock!"],
+    targets:"MAP ≥65, Glucose 110–180 (q30m), K⁺ >3.0 (HIET shifts K⁺)",
+    pitfall:"High-Dose Insulin is a potent INOTROPE — start it EARLY in severe CCB/BB shock, don't wait for arrest!", drugs:["norepi"] },
+  { id:"paracetamol_od", spec:"tox", name:"Paracetamol / Acetaminophen Toxicity", cls:"dx-tox", gl:"Rumack-Matthew",
+    hr1:["Draw 4-hour post-ingestion Paracetamol level (plot on Rumack-Matthew nomogram) + AST/ALT, INR, Lactate, Cr, pH","Activated Charcoal 50g PO if within 4h of ingestion & airway intact","IV N-Acetylcysteine (NAC) STAT if above treatment line, unknown time, or ↑AST/ALT: 150mg/kg/1h → 50mg/kg/4h → 100mg/kg/16h","Continue NAC until Paracetamol undetectable & INR/AST clearly improving","Monitor for Acute Liver Failure / King's College Transplant Criteria (pH <7.30 or INR >6.5 + Cr >3.4 + Grade 3–4 HE)"],
+    targets:"NAC within 8h of ingestion, Prevent ALF",
+    pitfall:"Never wait for the 4-hour level if patient presents >8h post-ingestion — start IV NAC empirically right away!", drugs:[] },
+  { id:"opioid_od", spec:"tox", name:"Opioid / Sedative Overdose", cls:"dx-tox", gl:"AHA / Tox",
+    hr1:["Support airway & BVM ventilation FIRST (hypoxia kills, not the opioid alone!)","Titrate IV Naloxone carefully: 0.04–0.4 mg IV q2–3m to restore RR ≥12 (avoid 2mg slam that triggers acute withdrawal/pulm edema!)","Start Naloxone infusion (2/3 of effective wake-up dose/hr) for long-acting opioids (Methadone/Tramadol/Fentanyl patches)","Check Fingerstick Glucose + 12-Lead ECG (Methadone QTc, Tramadol seizures) + Co-ingestants (Paracetamol/Salicylate)","Avoid Flumazenil in mixed Benzodiazepine/TCA overdose (precipitates intractable seizures!)"],
+    targets:"RR ≥12, SpO₂ ≥94%, Safe awakening without agitation",
+    pitfall:"NEVER give Flumazenil in chronic benzodiazepine users or suspected TCA co-ingestion!", drugs:[] }
 ];
 
 const CONFLICTS = [
   { p:["septic_shock","adhf"], t:"Septic Fluids vs Pulmonary Edema", d:"Use PLR/VTI dynamic checks, small 250mL boluses, lung B-lines, earlier NE." },
-  { p:["septic_shock","ards"], t:"Septic Fluids vs ARDS Conservative Fluids", d:"Prioritize NE for MAP ≥65; avoid positive balance." },
-  { p:["tbi_icp","ards"], t:"TBI Normocapnia vs ARDS Hypercapnia", d:"Keep 6 mL/kg PBW & raise RR to hold PaCO₂ 35–38." },
-  { p:["aki","septic_shock"], t:"Nephrotoxin Stewardship in Septic AKI", d:"Renal-adjust Meropenem/Vanco; avoid Pip-Tazo + Vanco." }
+  { p:["septic_shock","ards"], t:"Septic Fluids vs ARDS Conservative Fluids", d:"Prioritize NE for MAP ≥65; avoid positive fluid balance." },
+  { p:["tbi_icp","ards"], t:"TBI Normocapnia vs ARDS Permissive Hypercapnia", d:"Keep 6 mL/kg PBW & raise RR to hold PaCO₂ 35–38 (no hypercapnia!)." },
+  { p:["aki","septic_shock"], t:"Nephrotoxin Stewardship in Septic AKI", d:"Renal-adjust Meropenem/Vanco; avoid Pip-Tazo + Vanco combo." },
+  { p:["hemorrhagic_shock","tbi_icp"], t:"Permissive Hypotension vs TBI Perfusion", d:"TBI overrides permissive hypotension — maintain SBP ≥110 mmHg with 1:1:1 blood products!" },
+  { p:["massive_pe","septic_shock"], t:"RV Overload vs Sepsis Fluid Boluses", d:"Massive PE crashes with large fluid boluses — use early Norepinephrine & Echo guidance!" },
+  { p:["tls","aki"], t:"TLS Aggressive Hydration vs Oliguric AKI", d:"Monitor Lung B-lines & UOP hourly; switch to early CRRT instead of forcing fluids into anuric lungs." },
+  { p:["dka","adhf"], t:"DKA Rehydration vs Heart Failure", d:"Give slower balanced crystalloids (150–250 mL/h) with serial Lung B-lines & IVC checks." },
+  { p:["ugib","stemi"], t:"GI Hemorrhage vs Dual Antiplatelet Therapy", d:"Hold anticoagulants & P2Y12 until emergent EGD hemostasis; coordinate GI + Cardiology immediately." }
 ];
 
 const DRUG_DB = [
@@ -1736,11 +2050,55 @@ function rmCon(id) { const pt=getPt(); pt.consults=pt.consults.filter(x=>x.id!==
 
 /* DX, DRUGS, PUMPS, VITALS, VENT, EVENTS, LINES */
 function renderDx() {
-  const pt=getPt(), cs=CONFLICTS.filter(c=>pt.dx.includes(c.p[0])&&pt.dx.includes(c.p[1]));
-  $("dx-conflicts").innerHTML=cs.map(c=>`<div class="alert-box al-amber"><strong>⚡ Conflict — ${c.t}:</strong> ${c.d}</div>`).join("");
-  $("dx-picker").innerHTML=DX_DB.map(d=>`<button class="chip ${pt.dx.includes(d.id)?'active':''}" onclick="togDx('${d.id}')">${pt.dx.includes(d.id)?'✓ ':'+ '}${d.name}</button>`).join("");
-  $("dx-plans").innerHTML=pt.dx.map(id=>{ const d=DX_DB.find(x=>x.id===id); if(!d)return ""; return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;"><span class="dx-tag ${d.cls}">${d.name}</span><button class="btn btn-em btn-xs" onclick="pushDx('${d.id}')">+ Push Drugs</button></div><div style="display:flex;flex-direction:column;gap:5px;margin-bottom:6px;">${d.hr1.map((s,i)=>{const k=`${d.id}:${i}`,ck=pt.chk[k];return `<label class="chk-row"><input type="checkbox" ${ck?'checked':''} onchange="togChk('${k}')"><span>${s}</span></label>`;}).join("")}</div><div style="font-size:11px;color:var(--emerald);"><strong>Targets:</strong> ${d.targets}</div></div>`; }).join("");
+  const pt = getPt();
+  const cs = CONFLICTS.filter(c => pt.dx.includes(c.p[0]) && pt.dx.includes(c.p[1]));
+  $("dx-conflicts").innerHTML = cs.map(c => `<div class="alert-box al-amber"><strong>⚡ Conflict — ${c.t}:</strong> ${c.d}</div>`).join("");
+
+  S.dxSpec = S.dxSpec || "all";
+  const q = ($("dx-search") ? $("dx-search").value : "").trim().toLowerCase();
+  const bar = $("dx-spec-bar");
+  if (bar) {
+    bar.innerHTML = DX_SPECS.map(sp => {
+      const cnt = sp.id === "all" ? DX_DB.length : DX_DB.filter(d => d.spec === sp.id).length;
+      return `<button class="chip ${S.dxSpec===sp.id?'active':''}" style="white-space:nowrap;flex-shrink:0;" onclick="S.dxSpec='${sp.id}';renderDx();">${sp.lbl.replace(/\s*\(\d+\)/,'')} (${cnt})</button>`;
+    }).join("");
+  }
+
+  const filtered = DX_DB.filter(d => {
+    const specOk = q ? true : (S.dxSpec === "all" || d.spec === S.dxSpec);
+    const qOk = !q || (d.name + " " + (d.gl||"") + " " + (d.spec||"") + " " + d.hr1.join(" ")).toLowerCase().includes(q);
+    return specOk && qOk;
+  });
+
+  $("dx-picker").innerHTML = filtered.length
+    ? filtered.map(d => `<button class="chip ${pt.dx.includes(d.id)?'active':''}" onclick="togDx('${d.id}')">${pt.dx.includes(d.id)?'✓ ':'+ '}${d.name}</button>`).join("")
+    : `<div style="font-size:12px;color:var(--muted);padding:6px;">No matching diagnosis. Try another keyword.</div>`;
+
+  $("dx-plans").innerHTML = pt.dx.map(id => {
+    const d = DX_DB.find(x => x.id === id); if (!d) return "";
+    const spObj = DX_SPECS.find(x => x.id === d.spec);
+    return `
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span class="dx-tag ${d.cls}">${d.name}</span>
+            ${spObj ? `<span style="font-size:10px;color:var(--muted);font-weight:700;">${spObj.lbl} · ${d.gl||''}</span>` : ''}
+          </div>
+          ${d.drugs && d.drugs.length ? `<button class="btn btn-em btn-xs" onclick="pushDx('${d.id}')">+ Push Drugs</button>` : ''}
+        </div>
+        <div style="display:flex;flex-direction:column;gap:5px;margin-bottom:6px;">
+          ${d.hr1.map((s, i) => {
+            const k = `${d.id}:${i}`, ck = pt.chk[k];
+            return `<label class="chk-row"><input type="checkbox" ${ck?'checked':''} onchange="togChk('${k}')"><span>${s}</span></label>`;
+          }).join("")}
+        </div>
+        <div style="font-size:11px;color:var(--emerald);font-weight:700;">🎯 Targets: ${d.targets}</div>
+        ${d.pitfall ? `<div class="dx-pitfall"><strong>⚠ Pitfall:</strong> ${d.pitfall}</div>` : ''}
+      </div>
+    `;
+  }).join("");
 }
+
 function togDx(id) { const pt=getPt(); if(pt.dx.includes(id)){if(pt.dx.length<=1)return; pt.dx=pt.dx.filter(x=>x!==id);} else pt.dx.push(id); save(); renderDx(); renderBedHome(); }
 function togChk(k) { const pt=getPt(); pt.chk[k]=!pt.chk[k]; save(); }
 function pushDx(dxId) { const pt=getPt(), d=DX_DB.find(x=>x.id===dxId); let a=0,b=0; d.drugs.forEach(did=>{ if(pt.drugs.some(x=>x.id===did))return; if(evalDrug(pt,did).lv==="red"){b++;return;} const df=DRUG_DB.find(x=>x.id===did); if(df){pt.drugs.push({uid:"d"+Date.now()+Math.random().toString(36).slice(2,4),id:did,dose:df.dose});a++;} }); save(); renderBedHome(); toast(`Added ${a} drug(s)${b?` (${b} blocked!)`:""}`); }
@@ -2456,7 +2814,7 @@ function selectEcg(id) {
 }
 
 /* =====================================================================
-   v11.0 ANIMATION LIFECYCLE MANAGER + DYNAMIC 12-LEAD ECG ENGINE
+   v12.0 ANIMATION LIFECYCLE MANAGER + DYNAMIC 12-LEAD ECG ENGINE
    ===================================================================== */
 const V9_ANIM = { vent: null, ecg: null, pocus: null, skill: null };
 function stopAnim(k) { if (V9_ANIM[k]) { cancelAnimationFrame(V9_ANIM[k]); V9_ANIM[k] = null; } }
@@ -2743,7 +3101,7 @@ const POCUS_DB = {
 
 
 /* =====================================================================
-   v11.0 REAL CLINICAL PHOTO & VIDEO LIBRARY (100% VERIFIED MEDICAL MEDIA)
+   v12.0 REAL CLINICAL PHOTO & VIDEO LIBRARY (100% VERIFIED MEDICAL MEDIA)
    ===================================================================== */
 const REAL_MEDIA_DB = {
   // === BEDSIDE ECHO ===
@@ -3842,7 +4200,7 @@ function openPdfPreview() {
         </div>
 
         <div class="pdf-foot">
-          <span><strong>Vigil ICU v11.0</strong> · Bedside Shift Handover</span>
+          <span><strong>Vigil ICU v12.0</strong> · Bedside Shift Handover</span>
           <span>Outgoing MD: ___________________</span>
           <span>Incoming MD: ___________________</span>
         </div>
@@ -3948,7 +4306,10 @@ function saveCodeToBed() {
 
 /* ADMIT & LIVE CLOCK */
 function openAdmit(edit) {
-  $("ad-dx").innerHTML = DX_DB.map(d => `<option value="${d.id}">${d.name}</option>`).join("");
+  $("ad-dx").innerHTML = DX_SPECS.filter(s => s.id !== "all").map(sp => {
+    const opts = DX_DB.filter(d => d.spec === sp.id).map(d => `<option value="${d.id}">${d.name}</option>`).join("");
+    return opts ? `<optgroup label="${sp.lbl}">${opts}</optgroup>` : "";
+  }).join("");
   if (typeof renderAdmitBundles === "function") renderAdmitBundles(edit);
   if (edit) { const pt = getPt(); $("ad-hd").textContent = `✎ Edit ${pt.bed}`; $("ad-id").value = pt.id; $("ad-bed").value = pt.bed; $("ad-name").value = pt.name; $("ad-age").value = pt.age; $("ad-sex").value = pt.sex; $("ad-wt").value = pt.wt; $("ad-ht").value = pt.ht; $("ad-cr").value = pt.cr; $("ad-k").value = pt.k; $("ad-qtc").value = pt.qtc; $("ad-scai").value = pt.scai; $("ad-dx").value = pt.dx[0]; $("ad-alg").value = pt.hx.alg || ""; }
   else { $("ad-hd").textContent = "+ Admit ICU Bed"; $("ad-id").value = ""; $("ad-bed").value = `Bed 0${S.pts.length + 1}`; $("ad-name").value = ""; $("ad-alg").value = "NKDA"; }
@@ -3976,7 +4337,7 @@ load(); renderHome(); renderWard();
 clearInterval(window._clk); window._clk = setInterval(tick, 1000);
 
 /* =====================================================================
-   v11.0 BEDSIDE FLOW ENGINE:
+   v12.0 BEDSIDE FLOW ENGINE:
    1. Universal Quick Jump (Spotlight)
    2. Acute Deterioration 1-Screen Rescue ("Patient Crashing Now")
    3. 1-Tap Admission Bundles
@@ -4311,6 +4672,21 @@ function buildSpotlightIndex() {
   (SKILLS_DB || []).forEach(sk => {
     items.push({ cat:"SKILL", ico:"🩺", title:sk.name, sub:`Real Procedure Video + Checklist`, keys:`skill procedure ${sk.id} ${sk.name} ${sk.badge}`, run:()=>{ switchView("tools"); S.skId=sk.id; S.realVidIdx=0; openTool("skills"); } });
   });
+  // All 60 ICU Diagnoses (12 Specialties)
+  (DX_DB || []).forEach(d => {
+    const sp = (DX_SPECS.find(x => x.id === d.spec) || {}).lbl || "";
+    items.push({ cat:"DX PLAN", ico:"🩺", title:d.name, sub:`${sp} · ${d.gl||''}`, keys:`dx diagnosis ${d.id} ${d.name} ${sp} ${d.targets}`, run:()=>{
+      const pt = getPt();
+      if (pt) {
+        if (!pt.dx.includes(d.id)) { pt.dx.unshift(d.id); save(); }
+        S.dxSpec = d.spec || "all";
+        switchView("bed"); openSheet("sh-dx");
+      } else {
+        switchView("beds"); openAdmit(false);
+        setTimeout(() => { if ($("ad-dx")) $("ad-dx").value = d.id; }, 60);
+      }
+    }});
+  });
   // Infusions
   (INF_DB || []).forEach(dr => {
     items.push({ cat:"DRIP", ico:"💉", title:dr.name, sub:`${dr.cat} · ${dr.scheme || ''}`, keys:`infusion drip pump ${dr.name} ${dr.cat}`, run:()=>{ switchView("tools"); openTool("inf"); } });
@@ -4546,7 +4922,7 @@ if ("serviceWorker" in navigator) {
 </div>
 
 
-<!-- SPOTLIGHT QUICK JUMP MODAL (v11.0) -->
+<!-- SPOTLIGHT QUICK JUMP MODAL (v12.0) -->
 <div id="spot-modal" class="spot-bg" onclick="if(event.target.id==='spot-modal')closeSpotlight()">
   <div class="spot-box">
     <div class="spot-in-wrap">
@@ -4558,7 +4934,7 @@ if ("serviceWorker" in navigator) {
   </div>
 </div>
 
-<!-- ACUTE DETERIORATION ONE-SCREEN SHEET ("PATIENT CRASHING NOW" v11.0) -->
+<!-- ACUTE DETERIORATION ONE-SCREEN SHEET ("PATIENT CRASHING NOW" v12.0) -->
 <div id="sh-crash" class="sheet-bg" onclick="bgClose(event,'sh-crash')">
   <div class="sheet">
     <div class="sheet-hd"><h2 style="color:#fbbf24;">⚡ Acute Deterioration — 1-Screen Rescue</h2><button class="btn btn-xs" onclick="closeSheet('sh-crash')">← Back</button></div>
