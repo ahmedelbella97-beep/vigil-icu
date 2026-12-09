@@ -1,0 +1,25 @@
+{
+  "name": "Vigil ICU \u2014 Critical Care CDS",
+  "short_name": "Vigil ICU",
+  "description": "Bedside ICU Clinical Decision Support: Ward Board, Rounds, Vent Curves, 12-Lead ECG, Real Echo/POCUS & Hand Skills, QR Sync & PDF Handover.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07111e",
+  "theme_color": "#07111e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

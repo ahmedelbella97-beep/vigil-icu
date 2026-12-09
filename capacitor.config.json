@@ -1,0 +1,13 @@
+{
+  "appId": "com.vigilicu.cds",
+  "appName": "Vigil ICU",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#07111e"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
