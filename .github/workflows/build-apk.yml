@@ -5,6 +5,9 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-apk:
     runs-on: ubuntu-latest
@@ -29,30 +32,29 @@ jobs:
           npx cap add android
           npx cap sync android
 
-      - name: Apply Vigil ICU Launcher Icon & Permissions
+      - name: Apply Vigil ICU Launcher Icons & Camera/Mic Permissions
         run: |
-          python3 - << 'PY'
-          from PIL import Image
-          import os
-          src = Image.open('www/icon-512.png').convert('RGBA')
-          sizes = {'mipmap-mdpi':48, 'mipmap-hdpi':72, 'mipmap-xhdpi':96, 'mipmap-xxhdpi':144, 'mipmap-xxxhdpi':192}
-          for folder, sz in sizes.items():
-              d = f'android/app/src/main/res/{folder}'
-              os.makedirs(d, exist_ok=True)
-              resized = src.resize((sz, sz), Image.Resampling.LANCZOS)
-              resized.save(f'{d}/ic_launcher.png')
-              resized.save(f'{d}/ic_launcher_round.png')
-              resized.save(f'{d}/ic_launcher_foreground.png')
-          PY
+          cp -rf android-icons/* android/app/src/main/res/
+          rm -rf android/app/src/main/res/mipmap-anydpi-v26
 
-      - name: Build Debug APK (Ready to Install on Android)
+      - name: Build Debug APK
         run: |
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
 
-      - name: Upload Vigil-ICU-v11.apk Artifact
+      - name: Rename APK
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk Vigil-ICU-v11.0.apk
+
+      - name: Upload Vigil-ICU-v11.0.apk Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Vigil-ICU-v11-Android-APK
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          name: Vigil-ICU-v11.0-Android-APK
+          path: Vigil-ICU-v11.0.apk
+
+      - name: Publish Direct Download Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v11.0
+          name: Vigil ICU v11.0 (Android APK)
+          files: Vigil-ICU-v11.0.apk
