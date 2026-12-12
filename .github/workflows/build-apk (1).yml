@@ -34,7 +34,7 @@ jobs:
         id: ver
         run: |
           RAW_VER=$(node -p "require('./package.json').version")
-          SHORT_VER=$(echo "$RAW_VER" | sed 's/\.0$//')
+          SHORT_VER=$(echo "$RAW_VER" \vert{} sed 's/\.0$//')
           echo "version=$SHORT_VER" >> $GITHUB_OUTPUT
           echo "Building Vigil ICU v$SHORT_VER"
 
@@ -48,32 +48,10 @@ jobs:
         run: |
           cp -rf android-icons/* android/app/src/main/res/
           rm -rf android/app/src/main/res/mipmap-anydpi-v26
-          MANIFEST="android/app/src/main/AndroidManifest.xml"
-          if ! grep -q "android.permission.CAMERA" "$MANIFEST"; then
-            sed -i 's|<uses-permission android:name="android.permission.INTERNET" />|<uses-permission android:name="android.permission.INTERNET" />\n    <uses-permission android:name="android.permission.CAMERA" />|' "$MANIFEST"
-          fi
+          python3 -c 'p="android/app/src/main/AndroidManifest.xml"; s=open(p).read(); perm="android.permission.CAMERA"; s=s.replace("<application", f"<uses-permission android:name=\"{perm}\" />\n    <application", 1) if perm not in s else s; open(p,"w").write(s)'
 
       - name: Build Debug APK
         run: |
           cd android
           chmod +x gradlew
-          ./gradlew assembleDebug
-
-      - name: Rename APK
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk "Vigil-ICU-v${{ steps.ver.outputs.version }}.apk"
-
-      - name: Upload APK Artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: Vigil-ICU-v${{ steps.ver.outputs.version }}-Android-APK
-          path: Vigil-ICU-v${{ steps.ver.outputs.version }}.apk
-
-      - name: Publish Direct Download Release
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: v${{ steps.ver.outputs.version }}
-          name: Vigil ICU v${{ steps.ver.outputs.version }} (Android APK)
-          body: |
-            Automated Android APK build for **Vigil ICU v${{ steps.ver.outputs.version }}**.
-            Install directly over your previous version to preserve your PRO license and ICU patient data.
-          files: Vigil-ICU-v${{ steps.ver.outputs.version }}.apk
+          ./
